@@ -7,7 +7,7 @@
 **See what AI can do — a discovery gallery of AI works and tools**
 
 LLMs / Agents / Coding / Image / Audio & Video<br>
-**57** playable AI works · **1703** AI tools · **33** open-source projects · **36** categories
+**57** playable AI works · **1709** AI tools · **33** open-source projects · **36** categories
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ If this list helps you, please Star it so more people and agents can discover it
@@ -91,7 +91,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Coding Tools
 
-204 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
+205 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
 
 <table>
   <tr>
@@ -127,7 +127,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### MCP Services
 
-21 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
+23 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
 
 <table>
   <tr>
@@ -245,7 +245,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Video Tools
 
-264 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
+265 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
 
 <table>
   <tr>
@@ -281,7 +281,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Image Tools
 
-106 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
+107 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
 
 <table>
   <tr>
@@ -425,7 +425,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Design Tools
 
-103 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/设计工具/)
+104 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/设计工具/)
 
 <table>
   <tr>
