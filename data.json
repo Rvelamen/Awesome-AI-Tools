@@ -19188,5 +19188,16 @@
     ],
     "kind": "project",
     "id": "c375b47b-c30f-4737-bcf7-a7b2f500d33f"
+  },
+  {
+    "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts",
+    "title": "YouTube Transcripts MCP (AlphaOSINT)",
+    "type": "mcp",
+    "description": "Hosted MCP server (Streamable HTTP, https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts) that fetches transcripts of one or many YouTube videos or Shorts, with timestamps, language selection, optional translation and SRT, VTT or plain-text output, plus basic video metadata, as structured rows. Each call runs an Apify Actor on the user's own Apify account, billed per video transcribed plus per extended metadata lookup when requested; failed videos are not charged.",
+    "image": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/yhqxg2vZPwtBLHewL-actor-zPumutvB61fpEsglh-BKvKuzRTX3-image.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "cf753729-8afe-42ed-a4c9-8efa46b0b1ba"
   }
 ]
