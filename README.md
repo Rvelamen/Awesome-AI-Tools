@@ -91,7 +91,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Coding Tools
 
-203 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
+204 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
 
 <table>
   <tr>
@@ -245,7 +245,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Video Tools
 
-263 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
+264 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
 
 <table>
   <tr>

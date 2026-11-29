@@ -91,7 +91,7 @@
 
 ### 编程工具
 
-共 203 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
+共 204 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
 
 <table>
   <tr>
@@ -235,7 +235,7 @@
 
 ### 视频工具
 
-共 263 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
+共 264 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
 
 <table>
   <tr>
