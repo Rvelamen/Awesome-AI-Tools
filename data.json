@@ -19199,5 +19199,16 @@
       "MCP 服务"
     ],
     "id": "cf753729-8afe-42ed-a4c9-8efa46b0b1ba"
+  },
+  {
+    "url": "https://livefaceswap.pro",
+    "title": "LiveFaceSwap Pro",
+    "description": "浏览器里的实时摄像头换脸，不用显卡、不用安装，可在 OBS 里用于直播和视频会议",
+    "image": "https://livefaceswap.pro/og.png",
+    "category": [
+      "视频工具"
+    ],
+    "type": "web",
+    "id": "d2a040e5-d073-4262-9545-062586d0f4f7"
   }
 ]
