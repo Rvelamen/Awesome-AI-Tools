@@ -19280,5 +19280,16 @@
     ],
     "kind": "project",
     "id": "8a4f2d9c-6e31-4b7a-9c52-1d8e0f4a73b6"
+  },
+  {
+    "url": "https://careerbldr.com",
+    "title": "CareerBldr",
+    "type": "web",
+    "description": "AI resume and cover letter builder that tailors your resume to each job description, with ATS checks, templates and PDF/DOCX export. Paid plans from $9/month, with a 3-day free trial.",
+    "image": "https://careerbldr.com/logo/dark.png",
+    "category": [
+      "招聘求职求职"
+    ],
+    "id": "528304b7-116d-4983-a6a8-728bf9f364f8"
   }
 ]
