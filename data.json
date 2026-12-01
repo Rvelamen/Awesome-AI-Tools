@@ -19268,5 +19268,17 @@
       "编程工具"
     ],
     "id": "8a13314a-8c6c-4c09-a741-ab75caa312c6"
+  },
+  {
+    "url": "https://github.com/ashenp/palingo-epub-reader",
+    "title": "EPUB Reader by Palingo",
+    "type": "plugin",
+    "description": "Local-only Manifest V3 EPUB reader browser extension for Chrome, Edge, and Firefox with full-text search, highlights, notes, Markdown export, and optional handoff to Palingo's AI bilingual book translator.",
+    "image": "https://raw.githubusercontent.com/ashenp/palingo-epub-reader/main/public/icons/icon-128.png",
+    "category": [
+      "插件与扩展"
+    ],
+    "kind": "project",
+    "id": "8a4f2d9c-6e31-4b7a-9c52-1d8e0f4a73b6"
   }
 ]
