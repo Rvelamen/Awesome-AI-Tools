@@ -19291,5 +19291,17 @@
       "招聘求职求职"
     ],
     "id": "528304b7-116d-4983-a6a8-728bf9f364f8"
+  },
+  {
+    "url": "https://norcanvas.com/",
+    "title": "Nor Canvas",
+    "type": "web",
+    "description": "托管的 AI 无限画布工作台，可在画布上生成、连接和重组图片、文本和短视频；生成需登录，无需自备上游 API Key。",
+    "image": "https://norcanvas.com/og.png",
+    "category": [
+      "图像工具",
+      "设计工具"
+    ],
+    "id": "f0532378-6b4f-4689-8e4f-a50fb8f1976b"
   }
 ]
