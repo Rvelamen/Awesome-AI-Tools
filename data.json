@@ -19268,5 +19268,17 @@
       "编程工具"
     ],
     "id": "8a13314a-8c6c-4c09-a741-ab75caa312c6"
+  },
+  {
+    "url": "https://doodletoart.site/zh",
+    "title": "Doodle to Art",
+    "type": "web",
+    "description": "用浏览器画板勾勒构图并生成插画。每登录账号可免费成功生成并下载一张无额外水印原图，失败不消耗次数；之后使用预付积分。",
+    "image": "https://doodletoart.site/logo-doodle.png",
+    "category": [
+      "图片插画生成",
+      "图像工具"
+    ],
+    "id": "947ae874-a1ba-4296-8b7f-bf939b5dcabd"
   }
 ]
