@@ -19303,5 +19303,16 @@
       "设计工具"
     ],
     "id": "f0532378-6b4f-4689-8e4f-a50fb8f1976b"
+  },
+  {
+    "url": "https://aieffects.org/",
+    "title": "AI Effects",
+    "type": "web",
+    "description": "Browser studio for preset AI video effects plus text-to-video and image-to-video (Seedance, Nano Banana, GPT Image). New accounts get 6 image credits once (enough for a 1K image); videos require a credit pack (from $29) or a subscription, and failed renders return credits.",
+    "image": "https://aieffects.org/apple-touch-icon.png",
+    "category": [
+      "视频工具"
+    ],
+    "id": "945fabd6-9a18-4e29-89f8-e1f661fac810"
   }
 ]
