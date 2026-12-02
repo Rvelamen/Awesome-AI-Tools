@@ -19193,7 +19193,7 @@
     "url": "https://sandscale.dev",
     "title": "Sandscale",
     "type": "web",
-    "description": "为编程智能体提供 Firecracker 微虚机沙箱（独立内核，网络默认关闭，按允许列表开放）。按实际运行的 vCPU 小时计费。",
+    "description": "把编程智能体的工作从笔记本上移走。每位开发者最多 30 个环境，每个最多 16 核、32 GB 内存。",
     "image": "https://sandscale.dev/og.png",
     "category": [
       "编程工具"
