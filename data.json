@@ -19303,5 +19303,16 @@
       "设计工具"
     ],
     "id": "f0532378-6b4f-4689-8e4f-a50fb8f1976b"
+  },
+  {
+    "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-scholar",
+    "title": "Google Scholar MCP (AlphaOSINT)",
+    "type": "mcp",
+    "description": "Hosted MCP server (Streamable HTTP, https://mcp.apify.com/?tools=johnvc/google-scholar-api) that searches Google Scholar and returns papers with authors, publication, year, citation counts and links, plus formatted citations (MLA, APA, BibTeX), author profiles with h-index, an author's publications and per-article citation history as structured rows. Each call runs an Apify Actor on the user's own Apify account, billed per search query plus a small per-run setup charge.",
+    "image": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/yhqxg2vZPwtBLHewL-actor-m22qEjpnfxa4H1ijE-Opc0dpjMz9-image.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "35612674-a58d-4f94-b9c4-a38487bd67c7"
   }
 ]
