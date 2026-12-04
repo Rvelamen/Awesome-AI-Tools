@@ -19303,5 +19303,17 @@
       "设计工具"
     ],
     "id": "f0532378-6b4f-4689-8e4f-a50fb8f1976b"
+  },
+  {
+    "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "title": "Akii SEO & AI Search Optimizer",
+    "type": "plugin",
+    "description": "MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.",
+    "image": "https://raw.githubusercontent.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/v3.0.4/assets/social-preview.png",
+    "category": [
+      "插件与扩展"
+    ],
+    "kind": "project",
+    "id": "9b814fa4-f9a5-4898-902c-43ac76a6057e"
   }
 ]
