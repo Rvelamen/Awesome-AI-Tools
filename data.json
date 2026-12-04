@@ -19361,5 +19361,16 @@
       "MCP 服务"
     ],
     "id": "7d1a1e25-b9e0-4802-9f80-926555dbd131"
+  },
+  {
+    "url": "https://www.seeddance.io/",
+    "title": "Seedance AI Video Generator",
+    "type": "web",
+    "description": "Seedance AI video generator in the browser: text-to-video and image-to-video with Seedance 2.5 (4-30 s clips) and other video models in one web app. Generation can start without logging in, new accounts get sign-up bonus credits, and paid plans are listed on the pricing page. Downloads have no watermark.",
+    "image": "https://www.seeddance.io/apple-touch-icon.png",
+    "category": [
+      "视频工具"
+    ],
+    "id": "3cc8de03-e0b5-4517-8159-e2b720000aa8"
   }
 ]
