@@ -19326,5 +19326,18 @@
       "视频工具"
     ],
     "id": "945fabd6-9a18-4e29-89f8-e1f661fac810"
+  },
+  {
+    "url": "https://palapili.com/",
+    "title": "PalaPili",
+    "type": "web",
+    "description": "AI 图像与视频生成与编辑工作室：支持文本/参考图生成图像与视频、无限画布分镜与角色一致性、4K 无损放大、局部重绘、图像增强与去噪；注册送 10 免费积分，可商用授权。",
+    "image": "https://palapili.com/apple-touch-icon.png",
+    "category": [
+      "图像工具",
+      "视频工具",
+      "设计工具"
+    ],
+    "id": "cf22b097-8c12-4e45-b730-76c9e09e44a0"
   }
 ]
