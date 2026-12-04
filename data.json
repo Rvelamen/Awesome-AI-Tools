@@ -19350,5 +19350,16 @@
       "MCP 服务"
     ],
     "id": "35612674-a58d-4f94-b9c4-a38487bd67c7"
+  },
+  {
+    "url": "https://animate4me.com/api.html#mcp",
+    "title": "Animate4Me",
+    "type": "mcp",
+    "description": "Hosted MCP server (Streamable HTTP, https://animate4me.com/mcp) that turns a text prompt or an image into a ready Spine 4.2 2D animation for game symbols, objects and characters, returned as skeleton.json, atlas and texture in a ZIP. OAuth sign-in or Bearer API key; MCP access on the paid Studio and Pro plans, no free plan. In the official MCP Registry as com.animate4me/mcp.",
+    "image": "https://animate4me.com/assets/icon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "7d1a1e25-b9e0-4802-9f80-926555dbd131"
   }
 ]
