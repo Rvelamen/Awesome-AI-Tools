@@ -19361,5 +19361,16 @@
       "MCP 服务"
     ],
     "id": "7d1a1e25-b9e0-4802-9f80-926555dbd131"
+  },
+  {
+    "url": "https://www.eventtia.com/mcp-server/",
+    "title": "Eventtia MCP",
+    "type": "mcp",
+    "description": "Official hosted MCP server for the Eventtia event management platform (Streamable HTTP, https://connect-mcp.eventtia.com/mcp). 51 tools to manage events, attendees, registrations, agendas, check-ins and payments from AI assistants. OAuth 2.1 sign-in with dynamic client registration; requires an Eventtia account. In the official MCP Registry as com.eventtia/connect.",
+    "image": "https://raw.githubusercontent.com/Eventtia/connect-mcp-server/main/logo.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "8085e2b1-e338-41aa-888e-d795f12175f5"
   }
 ]
