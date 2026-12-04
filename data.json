@@ -19361,5 +19361,16 @@
       "MCP 服务"
     ],
     "id": "7d1a1e25-b9e0-4802-9f80-926555dbd131"
+  },
+  {
+    "url": "https://deedarc.com/security/",
+    "title": "DeedArc Case Assistant",
+    "type": "web",
+    "description": "面向英国有限公司商业房产过桥融资的案件文档助手。在已登录的案件中检索附件中的文字和图片，并可打开原文段落核对答案。",
+    "image": "https://deedarc.com/brand/social/deedarc.jpg",
+    "category": [
+      "文档工具"
+    ],
+    "id": "45f67355-a5aa-4c0c-b0a7-924e10661bce"
   }
 ]
