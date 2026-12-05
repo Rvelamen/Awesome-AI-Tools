@@ -19361,5 +19361,16 @@
       "MCP 服务"
     ],
     "id": "7d1a1e25-b9e0-4802-9f80-926555dbd131"
+  },
+  {
+    "url": "https://threenative.com/studio/",
+    "title": "ThreeNative Studio",
+    "type": "web",
+    "description": "Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export. Free trial, no card.",
+    "image": "https://threenative.com/apple-touch-icon.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "ace4c6af-8170-4212-a5a4-7b52b1e65bd3"
   }
 ]
