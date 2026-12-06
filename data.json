@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://diditreset.com",
+    "title": "DidItReset",
+    "type": "web",
+    "description": "Tracks verified global OpenAI Codex usage-limit resets and banked resets, with a 24- and 48-hour reset forecast and a personal weekly-reset countdown. No account required.",
+    "image": "",
+    "category": [
+      "编程工具"
+    ],
+    "id": "addff165-2f37-41c5-9cb0-283c227cde0e"
   }
 ]
