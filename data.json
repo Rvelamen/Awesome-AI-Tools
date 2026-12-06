@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://ours.meme/agent",
+    "title": "OursMeme MCP",
+    "type": "mcp",
+    "description": "面向 BNB Chain 永续合约的托管 MCP 服务：提供 BTC、ETH 与 24/7 Pyth 黄金永续合约行情查询、未签名交易 calldata 构建以及基于有界会话权限的自动化交易执行；支持 0-Fee 与 0.02% OI 平衡 Low-Fee 双费率模式，提供通用 48 工具（https://devapi.ours.meme/api/mcp）与币安 Agentic Wallet 50 工具（https://devapi.ours.meme/api/baw/mcp）双远程 Streamable HTTP 端点，目前处于 BNB Chain 测试网阶段",
+    "image": "https://ours.meme/apple-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "8b24f17a-821a-431f-8032-763547fb65f6"
   }
 ]
