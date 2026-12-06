@@ -19361,5 +19361,17 @@
       "MCP 服务"
     ],
     "id": "7d1a1e25-b9e0-4802-9f80-926555dbd131"
+  },
+  {
+    "url": "https://gikyapi.com/",
+    "title": "Giky API",
+    "type": "web",
+    "description": "面向开发者的托管图像与视频生成 API。按模型支持文生视频、图生视频或生图，使用统一的异步任务接口提交和查询。公开目录可查模型配置及价格，生成按预充值额度计费。",
+    "image": "https://gikyapi.com/icon.svg",
+    "category": [
+      "视频工具",
+      "图像工具"
+    ],
+    "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
   }
 ]
