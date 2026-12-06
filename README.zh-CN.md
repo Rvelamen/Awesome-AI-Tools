@@ -523,7 +523,7 @@
 
 ### 文档工具
 
-共 39 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/文档工具/)
+共 40 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/文档工具/)
 
 <table>
   <tr>
