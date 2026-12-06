@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://cliprelayai.com",
+    "title": "ClipRelay AI",
+    "type": "mcp",
+    "description": "托管 MCP 服务，支持查价、生成图片和视频及查询任务状态。统一网关另提供兼容 OpenAI 的接口和用于文本的 Anthropic Messages 接口。按量计费，生成任务失败自动退回余额。",
+    "image": "https://cliprelayai.com/logo.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "90baaeaf-5648-43a6-9731-03ef48241a27"
   }
 ]
