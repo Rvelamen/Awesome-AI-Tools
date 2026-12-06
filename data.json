@@ -19394,5 +19394,16 @@
       "编程工具"
     ],
     "id": "ace4c6af-8170-4212-a5a4-7b52b1e65bd3"
+  },
+  {
+    "url": "https://www.sprites.ai",
+    "title": "Sprites",
+    "type": "mcp",
+    "description": "面向广告与 SEO 的 AI 营销代理，提供托管 MCP 服务器：连接 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告账户，读取实时数据、排查浪费支出并提出修改建议，所有改动先以审批卡片呈现，经你批准后才会执行；Streamable HTTP 端点 https://mcp.sprites.ai/mcp，OAuth 2.1 登录，付费订阅制并提供 7 天 1 美元试用",
+    "image": "https://github.com/sprites-ai.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "55050be4-bd22-4411-9d8b-a99501d63b2f"
   }
 ]
