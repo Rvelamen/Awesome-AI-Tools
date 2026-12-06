@@ -19405,5 +19405,16 @@
       "MCP 服务"
     ],
     "id": "55050be4-bd22-4411-9d8b-a99501d63b2f"
+  },
+  {
+    "url": "https://freellmapihub.com/",
+    "title": "Free LLM API Hub",
+    "type": "web",
+    "description": "Open dataset (MIT) of LLM API providers that offer free tiers or trial credits. Each entry has a check date and a link to the provider's docs; the data is also served as a no-auth JSON API, CSV and llms.txt.",
+    "image": "",
+    "category": [
+      "编程工具"
+    ],
+    "id": "a15c5ec3-aa82-4816-908b-2e29a80e84f9"
   }
 ]
