@@ -19374,7 +19374,7 @@
     "id": "8085e2b1-e338-41aa-888e-d795f12175f5"
   },
   {
-    "url": "https://deedarc.com/security/",
+    "url": "https://deedarc.com/",
     "title": "DeedArc Case Assistant",
     "type": "web",
     "description": "面向英国有限公司商业房产过桥融资的案件文档助手。在已登录的案件中检索附件中的文字和图片，并可打开原文段落核对答案。",
@@ -19411,7 +19411,7 @@
     "title": "Free LLM API Hub",
     "type": "web",
     "description": "Open dataset (MIT) of LLM API providers that offer free tiers or trial credits. Each entry has a check date and a link to the provider's docs; the data is also served as a no-auth JSON API, CSV and llms.txt.",
-    "image": "",
+    "image": "https://freellmapihub.com/apple-touch-icon.png",
     "category": [
       "编程工具"
     ],
