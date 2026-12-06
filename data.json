@@ -19383,5 +19383,16 @@
       "文档工具"
     ],
     "id": "45f67355-a5aa-4c0c-b0a7-924e10661bce"
+  },
+  {
+    "url": "https://threenative.com/studio/",
+    "title": "ThreeNative Studio",
+    "type": "web",
+    "description": "Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export. Free trial, no card.",
+    "image": "https://threenative.com/apple-touch-icon.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "ace4c6af-8170-4212-a5a4-7b52b1e65bd3"
   }
 ]
