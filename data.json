@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://videotranslatorai.com/",
+    "title": "VideoTranslator AI",
+    "type": "web",
+    "description": "Online AI video translator and voice-cloned dubbing tool supporting 18 languages, AI vocal/BGM separation for background music preservation, side-by-side bilingual subtitle timeline editing, and 1080p MP4, SRT, and VTT exports. Offers a free 30-second watermarked preview after sign-up and email verification, with paid plans and top-ups for full-length exports.",
+    "image": "https://videotranslatorai.com/logo.svg",
+    "category": [
+      "视频工具"
+    ],
+    "id": "493a0950-a799-42b3-8544-258c57835cd8"
   }
 ]
