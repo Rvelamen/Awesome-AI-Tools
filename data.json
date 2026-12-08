@@ -19428,5 +19428,17 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://github.com/IMBAwallet/agent-mcp",
+    "title": "IMBA Wallet Agent MCP",
+    "type": "mcp",
+    "description": "面向 AI Agent 的 Ed25519 签名预付消费 MCP 服务器与 OpenAPI 工具集，支持虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 与 20,000+ 礼品卡，无加密货币提现接口；提供托管免密钥只读文档端点 imbawallet.com/mcp/docs 与预付消费端点 imbawallet.com/mcp/spend",
+    "image": "https://github.com/IMBAwallet.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "e5c715b9-fd92-4de1-b8b4-c93948ca5b74",
+    "kind": "project"
   }
 ]
