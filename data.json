@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://plainsay.app/",
+    "title": "Plainsay",
+    "type": "app",
+    "description": "MIT-licensed native macOS (Apple silicon) menu bar dictation app running on-device WhisperKit and NVIDIA Parakeet TDT v3, with optional BYOK OpenAI-compatible, local Ollama, or Cloud text polishing.",
+    "image": "",
+    "category": [
+      "音频工具"
+    ],
+    "id": "146dd321-b3c2-4ce0-ae71-e37fe466f1a6"
   }
 ]
