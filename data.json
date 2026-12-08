@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://nameintune.com/",
+    "title": "Name in Tune",
+    "type": "web",
+    "description": "根据姓名与共同回忆制作英文歌曲礼物，可先编辑歌词再生成录音；完整歌曲提供付费 MP3/WAV 下载及私人礼物页，一次性 $9 起。",
+    "image": "https://nameintune.com/brand/icon-512.png",
+    "category": [
+      "音频工具"
+    ],
+    "id": "7c47ea08-8a8d-485e-bde6-9c882f9f0dcf"
   }
 ]
