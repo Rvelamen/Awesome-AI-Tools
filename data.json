@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://improvado.io/docs-section-topic/improvado-mcp",
+    "title": "Improvado MCP",
+    "type": "mcp",
+    "description": "Query advertising, web analytics, and CRM data connected to an Improvado workspace. Compare campaign spend and conversions across connected ad platforms. Hosted Streamable HTTP with OAuth and an Improvado account.",
+    "image": "https://improvado.io/-/astro/favicon.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "399fde84-43c1-530f-b839-e3c922ee5a5b"
   }
 ]
