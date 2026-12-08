@@ -19428,5 +19428,16 @@
       "图像工具"
     ],
     "id": "28353a3e-644f-4a32-beea-d8ce09c4162c"
+  },
+  {
+    "url": "https://resizeimage.dev/",
+    "title": "ResizeImage.dev",
+    "type": "web",
+    "description": "浏览器内本地运行的在线图片尺寸调整工具：按精确像素、百分比或社交平台预设缩放，支持可视化裁剪与实时缩放预览，导出 JPG/PNG/WebP/AVIF 并可调质量，批量处理结果打包 ZIP 下载；所有处理在本地完成，图片不上传服务器。",
+    "image": "https://resizeimage.dev/apple-touch-icon.png",
+    "category": [
+      "图像工具",
+      "设计工具"
+    ]
   }
 ]
