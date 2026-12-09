@@ -245,7 +245,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Video Tools
 
-268 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
+269 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
 
 <table>
   <tr>
