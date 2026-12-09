@@ -19450,5 +19450,16 @@
       "MCP 服务"
     ],
     "id": "90baaeaf-5648-43a6-9731-03ef48241a27"
+  },
+  {
+    "url": "https://diditreset.com",
+    "title": "DidItReset",
+    "type": "web",
+    "description": "Tracks verified global OpenAI Codex usage-limit resets and banked resets, with a 24- and 48-hour reset forecast and a personal weekly-reset countdown. No account required.",
+    "image": "",
+    "category": [
+      "编程工具"
+    ],
+    "id": "addff165-2f37-41c5-9cb0-283c227cde0e"
   }
 ]
