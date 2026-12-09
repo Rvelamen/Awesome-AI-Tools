@@ -19610,5 +19610,16 @@
       "视频工具"
     ],
     "id": "0b7c9c2d-8f51-4c92-9632-7bd01c58843b"
+  },
+  {
+    "url": "https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj",
+    "title": "ChatSequel",
+    "type": "plugin",
+    "description": "免费无广告的 Chrome 扩展，在 ChatGPT 回复后按设定延迟自动发送续写消息（如「继续」），可按标签页单独开启或暂停；另提供 HANDOFF 摘要，把过长对话的上下文整理后带到新对话。会话内容不会发送给开发者服务器。",
+    "image": "https://vertexforth.com/assets/images/icons/favicon.svg",
+    "category": [
+      "效能工具"
+    ],
+    "id": "22970b34-2579-4f3d-92e2-2d03eccf7bab"
   }
 ]
