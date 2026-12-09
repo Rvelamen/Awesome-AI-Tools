@@ -7,7 +7,7 @@
 **AI 现在能做什么，一看便知：作品与工具的发现画廊**
 
 大语言模型 / Agent / 编程 / 图像 / 音视频<br>
-**57** 个可直接打开的 AI 作品 · **1722** 个 AI 工具 · **35** 个开源项目 · **36** 个分类
+**57** 个可直接打开的 AI 作品 · **1736** 个 AI 工具 · **36** 个开源项目 · **36** 个分类
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ 如果这份清单对你有帮助，欢迎 Star，让更多人和 Agent 发现它
@@ -91,7 +91,7 @@
 
 ### 编程工具
 
-共 207 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
+共 209 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
 
 <table>
   <tr>
@@ -127,7 +127,7 @@
 
 ### MCP 服务
 
-共 28 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
+共 31 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
 
 <table>
   <tr>
@@ -189,7 +189,7 @@
 
 ### 效能工具
 
-共 84 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
+共 86 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
 
 <table>
   <tr>
@@ -235,7 +235,7 @@
 
 ### 视频工具
 
-共 269 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
+共 272 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
 
 <table>
   <tr>
@@ -271,7 +271,7 @@
 
 ### 图像工具
 
-共 110 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
+共 113 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
 
 <table>
   <tr>
@@ -338,7 +338,7 @@
 
 ### 音频工具
 
-共 100 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/音频工具/)
+共 102 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/音频工具/)
 
 <table>
   <tr>
@@ -415,7 +415,7 @@
 
 ### 设计工具
 
-共 106 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/设计工具/)
+共 107 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/设计工具/)
 
 <table>
   <tr>
@@ -451,7 +451,7 @@
 
 ### 搜索引擎
 
-共 50 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/搜索引擎/)
+共 51 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/搜索引擎/)
 
 <table>
   <tr>
@@ -991,7 +991,7 @@
 
 ### 学习网站
 
-共 27 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/学习网站/)
+共 28 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/学习网站/)
 
 <table>
   <tr>
@@ -1140,7 +1140,7 @@
 | 项目分类 | 数量 |
 | --- | ---: |
 | [Agent 技能](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/Agent%20技能/) | 9 |
-| [MCP 服务](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/MCP%20服务/) | 11 |
+| [MCP 服务](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/MCP%20服务/) | 12 |
 | [CLI 工具](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/CLI%20工具/) | 6 |
 | [插件与扩展](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/插件与扩展/) | 5 |
 | [代理应用](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/代理应用/) | 3 |
