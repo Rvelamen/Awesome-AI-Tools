@@ -19483,5 +19483,16 @@
       "效能工具"
     ],
     "id": "ab649384-fc1c-4651-aacc-cda845ea4c65"
+  },
+  {
+    "url": "https://pipeyield.com/claude",
+    "title": "Pipeyield",
+    "type": "mcp",
+    "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server (Streamable HTTP, https://app.pipeyield.com/mcp). OAuth sign-in with a Pipeyield account. Free plan with limits, a 14-day trial for eligible users, and paid plans.",
+    "image": "",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "4d9186d2-72a7-4845-9378-1bf06dfdbdc9"
   }
 ]
