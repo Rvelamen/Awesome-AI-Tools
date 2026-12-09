@@ -19505,5 +19505,17 @@
       "MCP 服务"
     ],
     "id": "399fde84-43c1-530f-b839-e3c922ee5a5b"
+  },
+  {
+    "url": "https://kleooai.com/",
+    "title": "Kleo AI",
+    "type": "web",
+    "description": "对话式 AI 创作工作室：用 Seedance 2.5、可灵 Kling 4.0、Wan 3.0 生成视频，用 Nano Banana Pro、GPT Image 2.5、FLUX 3 生成图片，还能制作配音、音乐和最长 5 分钟的 4K 旁白短片；每次生成前显示所需积分。也可作为远程 MCP 服务器在 Claude、ChatGPT 中使用。积分包 5 欧元起，无需订阅。",
+    "image": "https://kleooai.com/brand/kleo-icon-dark-512.png",
+    "category": [
+      "视频工具",
+      "图像工具"
+    ],
+    "id": "cceb7b70-cbff-425d-a5e8-92713e4bc5ce"
   }
 ]
