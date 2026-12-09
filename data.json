@@ -19621,5 +19621,17 @@
       "效能工具"
     ],
     "id": "22970b34-2579-4f3d-92e2-2d03eccf7bab"
+  },
+  {
+    "url": "https://github.com/Frank-Masciopinto/ironheights",
+    "title": "Ironheights",
+    "type": "cli",
+    "description": "开源的 AI Agent 技能（SKILL.md / OpenClaw / ClawHub / Claude skills）与 MCP 工具安装前安全扫描器，基于固定规则检测提示注入、凭据读取、数据外传、远程执行安装与持久化，提供 CLI 与 MCP 服务器（ironheights mcp）；早期项目（pre-1.0），扫描结果无问题不代表技能一定安全",
+    "image": "https://www.ironheights.dev/icons/icon192.png",
+    "category": [
+      "CLI 工具"
+    ],
+    "id": "882173e2-676b-4049-853d-546e1080d940",
+    "kind": "project"
   }
 ]
