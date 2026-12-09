@@ -19472,5 +19472,16 @@
       "视频工具"
     ],
     "id": "493a0950-a799-42b3-8544-258c57835cd8"
+  },
+  {
+    "url": "https://sitewalkseo.com/",
+    "title": "Sitewalk for ChatGPT",
+    "type": "web",
+    "description": "在 ChatGPT 对话中检查网站的技术 SEO：按影响程度排列问题并给出修复方法；开启监控后，出现新的严重问题时会发邮件提醒。",
+    "image": "https://sitewalkseo.com/assets/og.png",
+    "category": [
+      "效能工具"
+    ],
+    "id": "ab649384-fc1c-4651-aacc-cda845ea4c65"
   }
 ]
