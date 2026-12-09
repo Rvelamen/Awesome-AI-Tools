@@ -19540,5 +19540,16 @@
       "图像工具"
     ],
     "id": "803a8dcc-e5e2-4ebd-9da7-b3a34d62b9d6"
+  },
+  {
+    "url": "https://apiclaw.biz/",
+    "title": "APIClaw",
+    "type": "web",
+    "description": "兼容 OpenAI 接口的 AI API 网关，按月固定价格（$19–$129/月）通过同一个接口调用多个模型系列，请求按权重计入每日额度，提供 50 次请求试用。与 Anthropic、OpenAI 等厂商无隶属关系。",
+    "image": "https://apiclaw.biz/logo.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "5aff702b-3875-4794-b626-1f3276cfb0b0"
   }
 ]
