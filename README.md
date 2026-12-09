@@ -1145,7 +1145,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ## Open-Source Projects
 
-Besides tools, the catalog includes **35** open-source projects, with cards showing stars, language and license automatically: [Browse all](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
+Besides tools, the catalog includes **36** open-source projects, with cards showing stars, language and license automatically: [Browse all](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
 
 | Category | Count |
 | --- | ---: |

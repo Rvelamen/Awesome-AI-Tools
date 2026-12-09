@@ -1135,7 +1135,7 @@
 
 ## 开源项目
 
-除工具外另收录 **35** 个开源项目，卡片自动展示 star 数、语言与 license：[浏览全部](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
+除工具外另收录 **36** 个开源项目，卡片自动展示 star 数、语言与 license：[浏览全部](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
 
 | 项目分类 | 数量 |
 | --- | ---: |
