@@ -19528,5 +19528,17 @@
       "音频工具"
     ],
     "id": "146dd321-b3c2-4ce0-ae71-e37fe466f1a6"
+  },
+  {
+    "url": "https://jenvid.com/",
+    "title": "JenVid",
+    "type": "web",
+    "description": "AI 视频与图像生成工作室，并提供 HTTP API 与 MCP 服务，可使用 Seedance、Kling、Wan、Nano Banana 等模型。每次生成前会显示固定的积分价格，使用预充值积分、无订阅，生成失败会自动退回积分。",
+    "image": "https://jenvid.com/apple-touch-icon.png",
+    "category": [
+      "视频工具",
+      "图像工具"
+    ],
+    "id": "803a8dcc-e5e2-4ebd-9da7-b3a34d62b9d6"
   }
 ]
