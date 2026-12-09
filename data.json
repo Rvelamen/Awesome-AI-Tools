@@ -19489,7 +19489,7 @@
     "title": "Pipeyield",
     "type": "mcp",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Hosted MCP server (Streamable HTTP, https://app.pipeyield.com/mcp). OAuth sign-in with a Pipeyield account. Free plan with limits, a 14-day trial for eligible users, and paid plans.",
-    "image": "",
+    "image": "https://pipeyield.com/favicon.ico",
     "category": [
       "MCP 服务"
     ],
@@ -19523,7 +19523,7 @@
     "title": "Plainsay",
     "type": "app",
     "description": "MIT-licensed native macOS (Apple silicon) menu bar dictation app running on-device WhisperKit and NVIDIA Parakeet TDT v3, with optional BYOK OpenAI-compatible, local Ollama, or Cloud text polishing.",
-    "image": "",
+    "image": "https://plainsay.app/assets/logo.svg",
     "category": [
       "音频工具"
     ],
