@@ -19563,5 +19563,18 @@
       "设计工具"
     ],
     "id": "7c3b6a41-2f58-4d9e-b0a7-5e91d4c8f263"
+  },
+  {
+    "url": "https://aihuntlist.com/",
+    "title": "AIHuntList",
+    "type": "web",
+    "description": "AI 产品发现平台：可按分类、标签与用例浏览 AI 工具，每条收录经人工编辑审核，核对工具的准确性、分类相关度与定价。免费浏览，无需注册订阅，条目页支持按关键词与分类检索。",
+    "image": "https://aihuntlist.com/apple-touch-icon.png",
+    "category": [
+      "搜索引擎",
+      "效能工具",
+      "学习网站"
+    ],
+    "id": "2f8c41d7-6b30-4e52-9a17-c4d38e0b5f91"
   }
 ]
