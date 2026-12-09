@@ -19645,5 +19645,16 @@
       "图片优化修复"
     ],
     "id": "5e831d35-a09d-4e96-a8a6-207d2ab220c0"
+  },
+{
+    "url": "https://www.500toolbox.com/api/mcp",
+    "title": "500Toolbox MCP",
+    "type": "mcp",
+    "description": "Hosted MCP server with 30 tools for AI agents, covering network and DNS checks, web, HTTP and SEO checks, hashing and password utilities, QR, currency and gold price data utilities, PDF and document conversion, and image utilities. Endpoint https://api.500toolbox.com/api/v1/mcp and npm package @500toolbox/mcp. Pricing: free tier with 100 credits a month plus 200 welcome credits, then pay per successful call, no subscription.",
+    "image": "https://www.500toolbox.com/logo-mark.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
   }
 ]
