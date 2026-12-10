@@ -19668,5 +19668,16 @@
       "MCP 服务"
     ],
     "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
+  },
+  {
+    "url": "https://unive.ai/",
+    "title": "Unive AI",
+    "type": "web",
+    "description": "AI admissions tutor for US college applicants. Reviews the whole application, grades essays, estimates admission chances and finds scholarships.",
+    "image": "",
+    "category": [
+      "写作工具"
+    ],
+    "id": "b174f7d1-46b9-43b5-9715-52fb7fc8dffa"
   }
 ]
