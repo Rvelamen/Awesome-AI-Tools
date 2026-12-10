@@ -19645,5 +19645,17 @@
       "图片优化修复"
     ],
     "id": "5e831d35-a09d-4e96-a8a6-207d2ab220c0"
+  },
+  {
+    "url": "https://cn.framesprite.com/",
+    "title": "帧灵 FrameSprite",
+    "type": "web",
+    "description": "AI 2D 游戏精灵图（Sprite Sheet）与骨骼/帧动画生成工具，支持从单张角色图生成透明背景的多动作动画帧，可直接导出用于 Unity、Godot 等游戏引擎。",
+    "image": "",
+    "category": [
+      "图像工具",
+      "图片插画生成"
+    ],
+    "id": "c4a7f812-3b9e-4d5a-8e1f-6a2b9c4d7e03"
   }
 ]
