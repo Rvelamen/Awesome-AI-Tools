@@ -19651,11 +19651,22 @@
     "title": "帧灵 FrameSprite",
     "type": "web",
     "description": "AI 2D 游戏精灵图（Sprite Sheet）与骨骼/帧动画生成工具，支持从单张角色图生成透明背景的多动作动画帧，可直接导出用于 Unity、Godot 等游戏引擎。",
-    "image": "",
+    "image": "https://cn.framesprite.com/favicon.ico",
     "category": [
       "图像工具",
       "图片插画生成"
     ],
     "id": "c4a7f812-3b9e-4d5a-8e1f-6a2b9c4d7e03"
+  },
+  {
+    "url": "https://www.500toolbox.com/api/mcp",
+    "title": "500Toolbox MCP",
+    "type": "mcp",
+    "description": "Hosted MCP server with 30 tools for AI agents, covering network and DNS checks, web, HTTP and SEO checks, hashing and password utilities, QR, currency and gold price data utilities, PDF and document conversion, and image utilities. Endpoint https://api.500toolbox.com/api/v1/mcp and npm package @500toolbox/mcp. Pricing: free tier with 100 credits a month plus 200 welcome credits, then pay per successful call, no subscription.",
+    "image": "https://www.500toolbox.com/logo-mark.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
   }
 ]
