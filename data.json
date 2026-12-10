@@ -19668,5 +19668,38 @@
       "MCP 服务"
     ],
     "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
+  },
+  {
+    "url": "https://beatmusic.ai",
+    "title": "BeatMusic",
+    "type": "web",
+    "description": "AI music generator that turns a mood, style or your lyrics into original songs with vocals.",
+    "image": "https://beatmusic.ai/favicon.ico",
+    "category": [
+      "音频工具"
+    ],
+    "id": "0c8b17fd-f59f-4177-b722-2d79147de416"
+  },
+  {
+    "url": "https://beatmv.ai",
+    "title": "BeatMV",
+    "type": "web",
+    "description": "AI music video generator that turns any song or MP3 into a beat-synced video.",
+    "image": "https://beatmv.ai/favicon.ico",
+    "category": [
+      "视频工具"
+    ],
+    "id": "05b709ec-8104-46fa-9a3a-c642566415b3"
+  },
+  {
+    "url": "https://gurutrans.app",
+    "title": "GuruTrans",
+    "type": "web",
+    "description": "AI translation and text tools in the browser: translate text, rewrite it in other styles, and convert text to Morse, ASCII or binary.",
+    "image": "https://gurutrans.app/guru-icon.png",
+    "category": [
+      "翻译"
+    ],
+    "id": "c4753270-b587-4d64-a66b-d7fec347a6e2"
   }
 ]
