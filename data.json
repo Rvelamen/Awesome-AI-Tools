@@ -19668,5 +19668,16 @@
       "MCP 服务"
     ],
     "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
+  },
+  {
+    "url": "https://www.echo99.app/",
+    "title": "echo99",
+    "type": "app",
+    "description": "Free AI call recorder and note taker that transcribes and summarizes meetings on your Mac.",
+    "image": "",
+    "category": [
+      "音频工具"
+    ],
+    "id": "506fc1fa-26c0-434b-9d07-4ef3952f9226"
   }
 ]
