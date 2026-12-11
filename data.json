@@ -19668,5 +19668,27 @@
       "MCP 服务"
     ],
     "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
+  },
+  {
+    "url": "https://www.klarr.net/en",
+    "title": "Klarr",
+    "type": "mcp",
+    "description": "面向独立餐厅的托管远程 MCP 服务器（https://www.klarr.net/mcp，Streamable HTTP，OAuth）：餐厅老板用自己的 Klarr 账户连接后，可通过 AI 助手查看和管理预订、顾客、菜单和营业时间。",
+    "image": "https://www.klarr.net/icone-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "531d73ea-7660-454c-baf5-d34a8a548761"
   }
+
+
+
+
+
+
+
+
+
+
+
 ]
