@@ -19668,5 +19668,16 @@
       "MCP 服务"
     ],
     "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
+  },
+  {
+    "url": "https://book2pub.com/",
+    "title": "Book2Pub",
+    "type": "web",
+    "description": "把一句创意或现成的 Word、Markdown 手稿做成可上传亚马逊 KDP 的绘本、小说、日志或解谜书，输出印刷用内页与整幅封面 PDF。",
+    "image": "https://book2pub.com/apple-touch-icon.png",
+    "category": [
+      "写作工具"
+    ],
+    "id": "f3eab084-05b5-4900-a925-b1d8d0b5f5b8"
   }
 ]
