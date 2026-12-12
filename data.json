@@ -19668,5 +19668,16 @@
       "MCP 服务"
     ],
     "id": "a3f7c91e-5b2d-4e8a-b6c4-9d1f2e7a5b30"
+  },
+  {
+    "url": "https://www.adspy.sh",
+    "title": "Adspy",
+    "type": "mcp",
+    "description": "Hosted ad-research MCP server for Claude, ChatGPT and Codex. Search public Meta and Google ads and the organic TikTok, YouTube and Instagram posts of a brand, with AI analyses, counts and dates. Streamable HTTP at https://www.adspy.sh/mcp with OAuth or an API key. Paid plans from $19 a month, with a 3-day trial that needs a card. Not affiliated with AdSpy (adspy.com).",
+    "image": "https://www.adspy.sh/apple-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "0339b65d-23d9-41c7-9e18-e427f03e5420"
   }
 ]
