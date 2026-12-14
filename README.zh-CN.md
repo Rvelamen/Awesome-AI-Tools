@@ -7,7 +7,7 @@
 **AI 现在能做什么，一看便知：作品与工具的发现画廊**
 
 大语言模型 / Agent / 编程 / 图像 / 音视频<br>
-**57** 个可直接打开的 AI 作品 · **1743** 个 AI 工具 · **37** 个开源项目 · **36** 个分类
+**57** 个可直接打开的 AI 作品 · **1748** 个 AI 工具 · **37** 个开源项目 · **36** 个分类
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ 如果这份清单对你有帮助，欢迎 Star，让更多人和 Agent 发现它
@@ -127,7 +127,7 @@
 
 ### MCP 服务
 
-共 33 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
+共 34 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
 
 <table>
   <tr>
@@ -338,7 +338,7 @@
 
 ### 音频工具
 
-共 103 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/音频工具/)
+共 104 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/音频工具/)
 
 <table>
   <tr>
@@ -379,7 +379,7 @@
 
 ### 写作工具
 
-共 85 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/写作工具/)
+共 86 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/写作工具/)
 
 <table>
   <tr>
