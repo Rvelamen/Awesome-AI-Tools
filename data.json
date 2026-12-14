@@ -19836,5 +19836,27 @@
       "学习网站"
     ],
     "id": "4c25f43e-b2fb-4866-85e4-5d3203b202b9"
+  },
+  {
+    "url": "https://badtimesai.cc",
+    "description": "一张照片生成约15秒 9:16 争吵/对口型舞蹈短视频（独立粉丝工具）",
+    "image": "https://badtimesai.cc/favicon.ico",
+    "category": [
+      "视频工具"
+    ],
+    "id": "666bb8d0-d5fd-467e-9efb-a771612d91a6",
+    "title": "Bad Times AI",
+    "type": "web"
+  },
+  {
+    "url": "https://freeaiclipper.com/",
+    "title": "ClipReap",
+    "type": "web",
+    "description": "免安装浏览器端 AI 长视频切片工具，将 YouTube、Twitch 录播与播客转为带字幕的 9:16 竖屏短视频，提供保留完整 16:9 画面的 Title bar、Blur fill 与 Facecam split 布局；免登录每日可试用 1 个最长 15 分钟视频（720p 带水印，自选 1 条保存），一次性时长包起价 4.99 美元/60 分钟（1080p 无水印）。",
+    "image": "https://raw.githubusercontent.com/xxrenzhe/ai-video-clipper-benchmark/main/assets/icon-512.png",
+    "category": [
+      "视频工具"
+    ],
+    "id": "ff14f830-b983-4d57-bf2e-a4e5ee6a3676"
   }
 ]
