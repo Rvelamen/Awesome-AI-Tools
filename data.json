@@ -19779,5 +19779,16 @@
     ],
     "id": "c0dfad76-47f7-4578-b333-f90f3b32274e",
     "kind": "project"
+  },
+  {
+    "url": "https://www.lobbyclip.com/",
+    "title": "LobbyClip",
+    "type": "web",
+    "description": "将两张人物或宠物照片生成双人互动短视频，支持跳舞、拥抱等场景，输出1–15秒的480p或720p MP4；采用一次性积分包，起价4.99美元，无订阅。",
+    "image": "https://www.lobbyclip.com/icon.svg",
+    "category": [
+      "视频工具"
+    ],
+    "id": "c025ec76-33b3-4cef-bfcc-8d095139cac1"
   }
 ]
