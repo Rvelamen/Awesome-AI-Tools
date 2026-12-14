@@ -19767,5 +19767,17 @@
       "MCP 服务"
     ],
     "id": "0339b65d-23d9-41c7-9e18-e427f03e5420"
+  },
+  {
+    "url": "https://github.com/ij8055563-wq/Autocat-mec",
+    "title": "AutoCat Scan",
+    "type": "mcp",
+    "description": "只读的 Solana 代币检查 MCP 服务器：读取 mint/freeze 权限、持币集中度与流动性，并用通俗英文解释 50 个常见 Solana 错误码",
+    "image": "https://github.com/ij8055563-wq.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "c0dfad76-47f7-4578-b333-f90f3b32274e",
+    "kind": "project"
   }
 ]
