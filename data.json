@@ -19814,5 +19814,16 @@
       "学习网站"
     ],
     "id": "b41d6f02-8a93-47c5-ae20-19d73c5b8e46"
+  },
+  {
+    "url": "https://www.freeaigo.com/",
+    "title": "FreeAI Go",
+    "type": "web",
+    "description": "免费浏览的英中双语 AI 资源导航，比较工具与模型的免费额度、访问条件并链接官方来源，提供入门指南；无需 FreeAI Go 账号，不提供模型推理或内容生成。",
+    "image": "https://www.freeaigo.com/favicon.svg",
+    "category": [
+      "学习网站"
+    ],
+    "id": "4c25f43e-b2fb-4866-85e4-5d3203b202b9"
   }
 ]
