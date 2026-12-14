@@ -19674,7 +19674,7 @@
     "title": "Unive AI",
     "type": "web",
     "description": "AI admissions tutor for US college applicants. Reviews the whole application, grades essays, estimates admission chances and finds scholarships.",
-    "image": "",
+    "image": "https://unive.ai/apple-icon.png",
     "category": [
       "写作工具"
     ],
@@ -19718,7 +19718,7 @@
     "title": "echo99",
     "type": "app",
     "description": "Free AI call recorder and note taker that transcribes and summarizes meetings on your Mac.",
-    "image": "",
+    "image": "https://www.echo99.app/assets/images/1d8dd331f86bbeca16b2112b4f94ae07-apple-touch-icon.png",
     "category": [
       "音频工具"
     ],
@@ -19808,7 +19808,7 @@
     "title": "Agent API AI",
     "type": "web",
     "description": "Evidence-first register and leaderboards of AI API relay services, public read-only API and llms.txt.",
-    "image": "",
+    "image": "https://agentapiai.com/favicon.ico",
     "category": [
       "编程工具",
       "效能工具"
@@ -19820,7 +19820,7 @@
     "title": "DocAI",
     "type": "web",
     "description": "Multilingual AI error encyclopedia and tutorials.",
-    "image": "",
+    "image": "https://docai.cc/favicon.svg",
     "category": [
       "学习网站"
     ],
@@ -19831,7 +19831,7 @@
     "title": "无阻云",
     "type": "web",
     "description": "VPN service for overseas Chinese users, with plans from $4.99/month.",
-    "image": "",
+    "image": "https://wuzu.cc/s4/icon.svg",
     "category": [
       "效能工具"
     ],
