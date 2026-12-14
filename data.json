@@ -4215,7 +4215,7 @@
     "id": "663cc20f-5118-4a55-ba23-9cb093c63aec"
   },
   {
-    "url": "https://teamorouter.com?utm_source=github&utm_medium=issue&utm_campaign=round3&utm_content=awesome-ai-tools-cn",
+    "url": "https://teamorouter.com",
     "title": "TeamoRouter",
     "description": "面向 AI 编程工具的 LLM API 智能路由网关，一个 Key 接入 Claude/GPT/Gemini/DeepSeek，实时路由优化成本，微信支付宝充值",
     "image": "https://teamorouter.com/favicon.ico",
@@ -7064,7 +7064,7 @@
     "id": "cb90d0a3-fe7c-488d-8e8a-12008d9f25ae"
   },
   {
-    "url": "https://imagineclip.com?ref=awesome-ai-tools",
+    "url": "https://imagineclip.com",
     "title": "ImagineClip",
     "description": "AI视频生成工具，支持社交短片、头像视频和风格化场景创作",
     "image": "https://imagineclip.com/og.png",
@@ -19825,16 +19825,5 @@
       "学习网站"
     ],
     "id": "b41d6f02-8a93-47c5-ae20-19d73c5b8e46"
-  },
-  {
-    "url": "https://wuzu.cc",
-    "title": "无阻云",
-    "type": "web",
-    "description": "VPN service for overseas Chinese users, with plans from $4.99/month.",
-    "image": "https://wuzu.cc/s4/icon.svg",
-    "category": [
-      "效能工具"
-    ],
-    "id": "2f95c8d7-61ae-4d03-b54a-8c07e2961a5d"
   }
 ]
