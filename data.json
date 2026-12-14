@@ -19847,5 +19847,15 @@
       "视频工具"
     ],
     "id": "ff14f830-b983-4d57-bf2e-a4e5ee6a3676"
+  },
+  {
+    "url": "https://harpa.ai",
+    "title": "HARPA AI",
+    "type": "web",
+    "description": "HARPA 是 Chrome 侧边栏里的 AI 智能体：读取当前页面，替你点击和输入，监控价格，并可在数十个标签页上运行同一套工作流。",
+    "category": [
+      "智能体"
+    ],
+    "id": "540929a2-e0e4-48c8-8c61-52ec77d0869b"
   }
 ]
