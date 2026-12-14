@@ -19734,5 +19734,16 @@
       "写作工具"
     ],
     "id": "f3eab084-05b5-4900-a925-b1d8d0b5f5b8"
+  },
+  {
+    "url": "https://martllm.com/docs/mcp",
+    "title": "MartLLM",
+    "type": "mcp",
+    "description": "Hosted MCP server and OpenAI-style API with one key for 660 AI models that make videos, pictures, music, speech, 3D and text from any app or agent. Streamable HTTP: sign-in connector https://api.martllm.com/mcp/connect (OAuth), key-based https://api.martllm.com/mcp, and keyless read-only https://api.martllm.com/mcp/public (list_models, get_model, quote). Listed in the official MCP Registry as com.martllm/mcp.",
+    "image": "https://martllm.com/apple-icon",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "289c8b5a-8b74-451a-a32e-805820ee250f"
   }
 ]
