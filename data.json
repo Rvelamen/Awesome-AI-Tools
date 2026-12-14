@@ -19802,5 +19802,39 @@
     ],
     "id": "f1fc5e29-6160-49c2-8849-d5e2581f1411",
     "kind": "project"
+  },
+  {
+    "url": "https://agentapiai.com",
+    "title": "Agent API AI",
+    "type": "web",
+    "description": "Evidence-first register and leaderboards of AI API relay services, public read-only API and llms.txt.",
+    "image": "",
+    "category": [
+      "编程工具",
+      "效能工具"
+    ],
+    "id": "7c2e9a41-3f58-4b6d-9a17-5e8c1d204f63"
+  },
+  {
+    "url": "https://docai.cc",
+    "title": "DocAI",
+    "type": "web",
+    "description": "Multilingual AI error encyclopedia and tutorials.",
+    "image": "",
+    "category": [
+      "学习网站"
+    ],
+    "id": "b41d6f02-8a93-47c5-ae20-19d73c5b8e46"
+  },
+  {
+    "url": "https://wuzu.cc",
+    "title": "无阻云",
+    "type": "web",
+    "description": "VPN service for overseas Chinese users, with plans from $4.99/month.",
+    "image": "",
+    "category": [
+      "效能工具"
+    ],
+    "id": "2f95c8d7-61ae-4d03-b54a-8c07e2961a5d"
   }
 ]
