@@ -19814,5 +19814,16 @@
       "学习网站"
     ],
     "id": "b41d6f02-8a93-47c5-ae20-19d73c5b8e46"
+  },
+  {
+    "url": "https://super-agent.team/",
+    "title": "Super Agent",
+    "type": "web",
+    "description": "一个全天在线的 AI 助手，连接你所有的 Mac 和 Windows 电脑，在你自己的电脑上调度 Claude Code、Codex 等编程智能体；可在网页、微信或 Telegram 下达任务。",
+    "image": "https://super-agent.team/favicon.svg",
+    "category": [
+      "智能体"
+    ],
+    "id": "90e488c1-8ff1-4ed6-b979-b55f3d9e9817"
   }
 ]
