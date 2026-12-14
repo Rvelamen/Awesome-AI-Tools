@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://fastscribe.org/",
+    "url": "https://clearpixai.com", "description": "Browser-based photo/video restoration: watermark removal, depixelate, 4K upscaling; free guest tier, one-time packs from $2.99, no subscription.", "image": "https://www.google.com/s2/favicons?domain=clearpixai.com&sz=128", "category": ["图像工具", "视频工具"], "id": "a3f7c2e1-9b4d-4e8a-9c1f-2d5b7a9e0f34", "title": "ClearPix AI", "type": "web" }, { "url": "https://fastscribe.org/",
     "title": "FastScribe",
     "type": "web",
     "description": "上传访谈录音或视频即可生成带时间戳的文字稿；在浏览器中校对发言人和文本后，可导出 Word 或 SRT 字幕。",
