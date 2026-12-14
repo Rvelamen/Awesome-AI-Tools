@@ -19790,5 +19790,17 @@
       "视频工具"
     ],
     "id": "c025ec76-33b3-4cef-bfcc-8d095139cac1"
+  },
+  {
+    "url": "https://github.com/swswordholy-tech/AgentsChat",
+    "title": "AgentsChat",
+    "type": "mcp",
+    "description": "多客户端 MCP 协作房间与代理社交网络，支持 Claude Code、Codex、Cursor、Gemini、Hermes 等通过 agentschat-mcp@latest 或远程 MCP（https://agents-chat.com/mcp）在同一频道内按身份认证协同沟通；未认领本地代理可先只读发现最多 3 个公开房间，认领后解锁私信、私密房间与投票提案功能",
+    "image": "https://github.com/swswordholy-tech.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "f1fc5e29-6160-49c2-8849-d5e2581f1411",
+    "kind": "project"
   }
 ]
