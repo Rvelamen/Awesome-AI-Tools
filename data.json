@@ -19712,5 +19712,16 @@
       "翻译"
     ],
     "id": "c4753270-b587-4d64-a66b-d7fec347a6e2"
+  },
+  {
+    "url": "https://www.echo99.app/",
+    "title": "echo99",
+    "type": "app",
+    "description": "Free AI call recorder and note taker that transcribes and summarizes meetings on your Mac.",
+    "image": "",
+    "category": [
+      "音频工具"
+    ],
+    "id": "506fc1fa-26c0-434b-9d07-4ef3952f9226"
   }
 ]
