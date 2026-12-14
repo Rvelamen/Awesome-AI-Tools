@@ -19847,5 +19847,16 @@
       "视频工具"
     ],
     "id": "ff14f830-b983-4d57-bf2e-a4e5ee6a3676"
+  },
+  {
+    "url": "https://pepys.co/",
+    "title": "Pepys Transcribe",
+    "type": "web",
+    "description": "将音频和视频转为带时间戳的可编辑文本，支持说话人标记和 SRT/VTT 字幕导出。注册后可免费试用 60 分钟，之后按用量购买点数。",
+    "image": "https://pepys.co/icon.png",
+    "category": [
+      "音频工具"
+    ],
+    "id": "3eb77b3b-897c-4ba6-b6c7-26ff54aacb13"
   }
 ]
