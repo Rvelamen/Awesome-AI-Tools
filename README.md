@@ -389,7 +389,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Writing Tools
 
-84 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/写作工具/)
+85 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/写作工具/)
 
 <table>
   <tr>

@@ -379,7 +379,7 @@
 
 ### 写作工具
 
-共 84 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/写作工具/)
+共 85 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/写作工具/)
 
 <table>
   <tr>
