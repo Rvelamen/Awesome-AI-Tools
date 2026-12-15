@@ -19853,6 +19853,7 @@
     "title": "HARPA AI",
     "type": "web",
     "description": "HARPA 是 Chrome 侧边栏里的 AI 智能体：读取当前页面，替你点击和输入，监控价格，并可在数十个标签页上运行同一套工作流。",
+    "image": "https://harpa.ai/apple-touch-icon.png",
     "category": [
       "智能体"
     ],
