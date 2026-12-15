@@ -19868,5 +19868,17 @@
       "音频工具"
     ],
     "id": "3eb77b3b-897c-4ba6-b6c7-26ff54aacb13"
+  },
+  {
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "title": "Health Vietnam",
+    "description": "面向医疗问答、化验单解读与 WHO 亚太营养规划的 5 个可安装 SKILL.md 智能体技能包，附零鉴权远程 MCP（37 项临床计算接口）、41 项浏览器端健康工具与 15 语言循证医学目录",
+    "image": "https://healthvietnam.com/favicon.ico",
+    "category": [
+      "Agent 技能"
+    ],
+    "type": "skill",
+    "id": "c5444b64-c68e-40ea-871f-077a52cc7bf4",
+    "kind": "project"
   }
 ]
