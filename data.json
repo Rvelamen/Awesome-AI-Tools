@@ -19881,5 +19881,16 @@
     "type": "skill",
     "id": "c5444b64-c68e-40ea-871f-077a52cc7bf4",
     "kind": "project"
+  },
+  {
+    "url": "https://hangamasterpiece.com/your-room",
+    "title": "Hang a Masterpiece",
+    "type": "web",
+    "description": "AI 挂画助手：上传房间照片，AI 识别家具、颜色和墙面空余位置，推荐公有领域名画（约 13.5 万幅，来自博物馆开放获取馆藏）、尺寸、画框和按比例排布的画墙方案，并在你自己的墙上透视预览；画作按需打印装裱，到手即可悬挂。",
+    "image": "https://hangamasterpiece.com/apple-icon.png",
+    "category": [
+      "设计工具"
+    ],
+    "id": "8af2d7b3-1441-452d-a5dc-a114c92ba67f"
   }
 ]
