@@ -19881,5 +19881,15 @@
     "type": "skill",
     "id": "c5444b64-c68e-40ea-871f-077a52cc7bf4",
     "kind": "project"
+  },
+  {
+    "url": "https://www.images-upscale.com/en/image-upscaler",
+    "title": "Images Upscale",
+    "type": "web",
+    "description": "浏览器端 2x/4x AI 图像超分放大工具：放大时分离 RGB 与 32 位 Alpha 通道以保留透明 PNG 抠图边缘，支持最多 50 张批量打包 ZIP，并内置纯本地免重编码的 300/600 DPI 印刷元数据写入工具。",
+    "category": [
+      "图片无损放大"
+    ],
+    "id": "32e27255-932c-4197-b71f-1b9e553fc1a9"
   }
 ]
