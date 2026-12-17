@@ -19960,5 +19960,17 @@
       "图片无损放大"
     ],
     "id": "32e27255-932c-4197-b71f-1b9e553fc1a9"
+  },
+  {
+    "url": "https://aiimagetoimage.dev/",
+    "title": "AI Image to Image",
+    "type": "web",
+    "description": "浏览器端 AI 图生图与分层画布工作台，支持最多 5 张参考图、1K–8K 输出与原生透明 PNG 导出，采用不设订阅的一次性积分包。",
+    "image": "https://aiimagetoimage.dev/api/media/brand/v2/apple-touch-icon.png",
+    "category": [
+      "图像工具",
+      "商品图生成"
+    ],
+    "id": "ee729836-ce32-474b-ad56-99831f153f68"
   }
 ]
