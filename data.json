@@ -19938,5 +19938,17 @@
       "音频工具"
     ],
     "id": "a9d8b9d1-4f3d-4154-8054-8c4d42c993bc"
+  },
+  {
+    "url": "https://github.com/siopenany/just-mcps/tree/main/packages/xiaohongshu-research-mcp",
+    "title": "Xiaohongshu Research MCP",
+    "type": "mcp",
+    "description": "小红书（RedNote）笔记搜索、笔记详情与热门评论采样的 MCP 服务器，无需 Cookie，适用于竞品与内容研究；支持 Claude、Cursor、Codex 等本地 stdio 客户端（npx -y @openanysi/xiaohongshu-research-mcp）。数据工具使用 OpenAny API Key 按次计费，实用工具无需 Key",
+    "image": "https://github.com/siopenany.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "6f130333-54f5-4e73-b80f-35084126ff1f",
+    "kind": "project"
   }
 ]
