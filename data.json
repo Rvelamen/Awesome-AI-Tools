@@ -19881,5 +19881,17 @@
     "type": "skill",
     "id": "c5444b64-c68e-40ea-871f-077a52cc7bf4",
     "kind": "project"
+  },
+  {
+    "category": [
+      "图像工具",
+      "视频工具"
+    ],
+    "description": "AI photo and video restoration studio: watermark removal, depixelate, and 4K upscale with exact original dimensions and no output watermark. Free guest tier 3 uses/day; one-time packs from $2.99, no subscription.",
+    "id": "clearpix-ai",
+    "image": "https://clearpixai.com/favicon.ico",
+    "title": "ClearPix AI",
+    "type": "web",
+    "url": "https://clearpixai.com"
   }
 ]
