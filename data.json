@@ -19916,5 +19916,16 @@
       "设计工具"
     ],
     "id": "8af2d7b3-1441-452d-a5dc-a114c92ba67f"
+  },
+  {
+    "url": "https://www.nolyn.ai/zh/ai-product-video-generator",
+    "title": "Nolyn AI 商品视频生成器",
+    "type": "web",
+    "description": "根据商品图片和参考视频生成新的商品广告短片，并展示参考片与成片的逐镜对照。查找参考素材有免费额度，视频生成需要付费套餐。",
+    "image": "https://www.nolyn.ai/og/og-zh.png",
+    "category": [
+      "视频工具"
+    ],
+    "id": "1b968bf5-f2b8-475c-8fff-369e5cd88ff0"
   }
 ]
