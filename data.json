@@ -19927,5 +19927,16 @@
       "视频工具"
     ],
     "id": "1b968bf5-f2b8-475c-8fff-369e5cd88ff0"
+  },
+  {
+    "url": "https://tinymusic.ai/",
+    "title": "TinyMusic",
+    "type": "web",
+    "description": "输入提示词或歌词，几分钟内生成带人声或纯伴奏的完整 AI 歌曲，支持多流派、歌词创作、人声分离和音效生成，可免费下载无水印 MP3/WAV。",
+    "image": "https://tinymusic.ai/logo.png",
+    "category": [
+      "音频工具"
+    ],
+    "id": "a9d8b9d1-4f3d-4154-8054-8c4d42c993bc"
   }
 ]
