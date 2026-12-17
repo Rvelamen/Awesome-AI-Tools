@@ -19881,5 +19881,17 @@
     "type": "skill",
     "id": "c5444b64-c68e-40ea-871f-077a52cc7bf4",
     "kind": "project"
+  },
+  {
+    "url": "https://github.com/ClickHouse/loom",
+    "title": "ClickHouse Loom",
+    "description": "自托管的 MCP 服务器，团队的编码代理（Claude Code、Codex、Cursor 等）在其中共享与代码关联的记忆、代码索引和文档搜索；记忆提到的函数或文件发生变化后，该记忆会被标记",
+    "image": "https://github.com/ClickHouse.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "type": "mcp",
+    "id": "538f5faf-b44f-440c-95dd-71259eb52d44",
+    "kind": "project"
   }
 ]
