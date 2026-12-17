@@ -19972,5 +19972,16 @@
       "商品图生成"
     ],
     "id": "ee729836-ce32-474b-ad56-99831f153f68"
+  },
+  {
+    "url": "https://agentsfinance.io/ai-agents-for-accounting/",
+    "title": "Agents Finance",
+    "type": "web",
+    "description": "面向财务与会计团队的英语与西班牙语双语学习网站：讲解 AI 智能体在 ERP（SAP、NetSuite、Odoo、Xero、QuickBooks 等）中的实际应用，提供分步教程、提示词、可下载的 Excel 模板以及审批权限与风险控制指南",
+    "image": "https://agentsfinance.io/favicon.svg",
+    "category": [
+      "学习网站"
+    ],
+    "id": "b3dd9977-11e9-499d-975e-65e1e524bcbf"
   }
 ]
