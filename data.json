@@ -19893,5 +19893,17 @@
     "title": "ClearPix AI",
     "type": "web",
     "url": "https://clearpixai.com"
+  },
+  {
+    "url": "https://maxgrowth.ai/geo/",
+    "title": "MaxGrowth Answers",
+    "type": "web",
+    "description": "输入品牌名与核心品类即可在线免费实测品牌在豆包、千问、DeepSeek、ChatGPT、Gemini、Perplexity 6 大 AI 搜索引擎中的推荐排名与引用来源，并支持周度自动追踪（首月免费试用，后续付费订阅）。",
+    "image": "https://maxgrowth.ai/assets/icons/apple-touch-icon.png",
+    "category": [
+      "搜索引擎",
+      "效能工具"
+    ],
+    "id": "9b88f7da-36f6-45c0-8989-3c5b0fff2f1b"
   }
 ]
