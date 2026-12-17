@@ -19888,7 +19888,7 @@
       "视频工具"
     ],
     "description": "AI photo and video restoration studio: watermark removal, depixelate, and 4K upscale with exact original dimensions and no output watermark. Free guest tier 3 uses/day; one-time packs from $2.99, no subscription.",
-    "id": "clearpix-ai",
+    "id": "5d3f7a21-b4c6-4e9d-8f2a-1c0b7e6d9a42",
     "image": "https://clearpixai.com/favicon.ico",
     "title": "ClearPix AI",
     "type": "web",
@@ -19898,7 +19898,7 @@
     "url": "https://maxgrowth.ai/geo/",
     "title": "MaxGrowth Answers",
     "type": "web",
-    "description": "输入品牌名与核心品类即可在线免费实测品牌在豆包、千问、DeepSeek、ChatGPT、Gemini、Perplexity 6 大 AI 搜索引擎中的推荐排名与引用来源，并支持周度自动追踪（首月免费试用，后续付费订阅）。",
+    "description": "输入品牌名与核心品类即可在线免费实测品牌在豆包、通义、文心、混元、ChatGPT、Gemini、Perplexity、Claude、DeepSeek 9 个 AI 答案源中的可见度与引用来源，并支持付费周度自动追踪（$99/月起）。",
     "image": "https://maxgrowth.ai/assets/icons/apple-touch-icon.png",
     "category": [
       "搜索引擎",
@@ -19959,7 +19959,8 @@
     "category": [
       "图片无损放大"
     ],
-    "id": "32e27255-932c-4197-b71f-1b9e553fc1a9"
+    "id": "32e27255-932c-4197-b71f-1b9e553fc1a9",
+    "image": "https://www.images-upscale.com/favicon.svg"
   },
   {
     "url": "https://aiimagetoimage.dev/",
@@ -19992,7 +19993,8 @@
     "category": [
       "视频工具"
     ],
-    "id": "9a581d35-7a88-44e3-8a43-94794097ee3f"
+    "id": "9a581d35-7a88-44e3-8a43-94794097ee3f",
+    "image": "https://www.spokesx.com/images/favicon/spokesx-favicon.png"
   },
   {
     "url": "https://github.com/ClickHouse/loom",
