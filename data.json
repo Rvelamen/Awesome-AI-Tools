@@ -19554,6 +19554,17 @@
     "id": "5aff702b-3875-4794-b626-1f3276cfb0b0"
   },
   {
+    "url": "https://rubk.ai/",
+    "title": "Rubk",
+    "type": "web",
+    "description": "通过 OpenAI 兼容接口和原生 Gemini 接口调用模型，可为每个密钥设置模型与 IP 访问范围，并查看每次请求的用量和延迟。",
+    "image": "https://rubk.ai/logo.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "7a4c8260-32c3-45d8-8f0a-3a0a79da37c8"
+  },
+  {
     "url": "https://resizeimage.dev/",
     "title": "ResizeImage.dev",
     "type": "web",
