@@ -20007,5 +20007,17 @@
     "type": "mcp",
     "id": "538f5faf-b44f-440c-95dd-71259eb52d44",
     "kind": "project"
+  },
+  {
+    "url": "https://github.com/joenayer/computer-use-mini",
+    "title": "computer-use-mini",
+    "description": "开源单文件 Rust MCP 服务器，通过原生无障碍树（AT-SPI2、AXUIElement、UIA）与 Chrome 扩展/CDP 差分快照在后台操控 Linux、macOS 和 Windows 桌面与浏览器，不抢占窗口焦点或鼠标。",
+    "image": "https://github.com/joenayer.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "type": "mcp",
+    "id": "909f2345-0d70-48b1-b1e3-57a6290ed9fb",
+    "kind": "project"
   }
 ]
