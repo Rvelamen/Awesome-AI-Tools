@@ -3,7 +3,7 @@
     "url": "https://pixmint.ai/",
     "title": "Pixmint (pixmint.ai)",
     "type": "web",
-    "description": "用参考照片换装或更换背景，再把选定的照片作为视频首帧。可对照原图检查五官和服装细节。",
+    "description": "上传本人照片即可用 Keep face 换装、换背景或生成职业头像，也可一次加入最多 16 张参考图；选定的照片还能作为图生视频的首尾帧。",
     "image": "https://pixmint.ai/favicon.svg",
     "category": [
       "图像工具",
@@ -20036,7 +20036,7 @@
     "url": "https://marly.studio",
     "title": "Marly Studio",
     "type": "web",
-    "description": "将 Twitch、Kick 与 TikTok 直播回放链接自动剪辑为竖屏短视频：AI 亮点筛选、源帧率输出（最高 60fps），支持 MP4/MKV/MOV 上传，访客无需注册即可使用。",
+    "description": "将 Twitch、Kick 与 TikTok 直播回放的链接或录播文件自动剪成带字幕的 9:16 竖屏短视频：AI 挑选片段并附上入选理由，输出 60fps，支持 MP4/MOV/MKV/WebM 上传；访客无需注册即可免费试用（每周 4 小时源视频额度，免费导出带水印）。",
     "image": "https://marly.studio/favicon.ico",
     "category": [
       "视频工具"
