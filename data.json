@@ -20019,5 +20019,16 @@
     "type": "mcp",
     "id": "909f2345-0d70-48b1-b1e3-57a6290ed9fb",
     "kind": "project"
+  },
+  {
+    "url": "https://marly.studio",
+    "title": "Marly Studio",
+    "type": "web",
+    "description": "将 Twitch、Kick 与 TikTok 直播回放链接自动剪辑为竖屏短视频：AI 亮点筛选、源帧率输出（最高 60fps），支持 MP4/MKV/MOV 上传，访客无需注册即可使用。",
+    "image": "https://marly.studio/favicon.ico",
+    "category": [
+      "视频工具"
+    ],
+    "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
   }
 ]
