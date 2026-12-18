@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://pixmint.ai/",
+    "title": "Pixmint (pixmint.ai)",
+    "type": "web",
+    "description": "用参考照片换装或更换背景，再把选定的照片作为视频首帧。可对照原图检查五官和服装细节。",
+    "image": "https://pixmint.ai/favicon.svg",
+    "category": [
+      "图像工具",
+      "视频工具"
+    ],
+    "id": "b5f76dec-df06-4872-a6d7-39f4ca036a21"
+  },
+  {
     "url": "https://fastscribe.org/",
     "title": "FastScribe",
     "type": "web",

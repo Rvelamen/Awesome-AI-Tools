@@ -281,7 +281,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Image Tools
 
-117 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
+118 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
 
 <table>
   <tr>
