@@ -20042,5 +20042,16 @@
       "视频工具"
     ],
     "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
+  },
+  {
+    "url": "https://freevideogenerator.app/",
+    "title": "FreeVideoGenerator",
+    "type": "web",
+    "description": "浏览器端多模型 AI 短视频生成工作台，支持 Seedance 2.5、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起）与 Remote MCP 接入，失败任务自动退还积分。",
+    "image": "https://asset.freevideogenerator.app/media/site-2026-10-18-v1/apple-touch-icon.png",
+    "category": [
+      "视频工具"
+    ],
+    "id": "7f392d4b-2ab1-4bb7-be17-5f97337c3c15"
   }
 ]
