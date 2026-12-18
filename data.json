@@ -20042,5 +20042,16 @@
       "视频工具"
     ],
     "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
+  },
+  {
+    "url": "https://keenable.ai",
+    "title": "Keenable",
+    "type": "mcp",
+    "description": "Hosted MCP server for web search and page fetch, built for AI agents: search_web_pages returns ranked results with snippets, and fetch_page_content returns a page as clean markdown. Streamable HTTP at https://api.keenable.ai/mcp with a Keenable API key (KEENABLE_API_KEY); a keyless option at https://api.keenable.ai/mcp-public is also available. Also usable through the official @keenable/mcp stdio bridge, the keenable-cli and the Python and TypeScript SDKs.",
+    "image": "https://keenable.ai/favicon.ico",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "4f7dc3f3-2eda-47fb-9e91-020ca9a77985"
   }
 ]
