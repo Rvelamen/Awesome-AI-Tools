@@ -20042,5 +20042,18 @@
       "视频工具"
     ],
     "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
+  },
+  {
+    "url": "https://aitrustlist.com/",
+    "title": "AITrustList",
+    "type": "web",
+    "description": "AITrustList 是一个免费的公开 AI 软件目录与市场情报平台。它按估算的月度网站流量与真实增长信号对 AI 工具排名，而不是投票数，因此排序反映的是实际采用情况而不是营销声量。每个条目都附有署名编辑撰写的优缺点与最后验证日期，帮助读者判断信息是否仍然准确。平台同时追踪 AppSumo、ProductCanyon 与 DealMirror 的终身优惠，并按任务与工作流整理工具条目。浏览完全免费，无需注册账号，也没有付费排名。站点由 Crownbyte LTD 运营。",
+    "image": "https://aitrustlist.com/apple-touch-icon.png",
+    "category": [
+      "搜索引擎",
+      "效能工具",
+      "学习网站"
+    ],
+    "id": "a3e6bd87-55b0-4ef8-8932-5b953253a0ab"
   }
 ]
