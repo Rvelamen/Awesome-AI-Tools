@@ -20042,5 +20042,16 @@
       "视频工具"
     ],
     "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
+  },
+  {
+    "url": "https://outrun.to",
+    "title": "Outrun AI",
+    "type": "web",
+    "description": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models. Pay as you go from one USD balance, with no monthly subscription. Base URL https://api.outrun.to/v1; works with OpenAI SDKs and tools that accept a custom base URL.",
+    "image": "https://outrun.to/assets/outrun/web/apple-touch-icon.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "7327062d-00ca-4782-9e52-c85a12bd45a4"
   }
 ]
