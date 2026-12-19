@@ -17578,6 +17578,18 @@
     "kind": "project"
   },
   {
+    "url": "https://github.com/A7s-AI/a7s-builder",
+    "title": "A7s Builder",
+    "type": "library",
+    "description": "面向编码代理（Codex、Orca、Claude Code、Antigravity 等）的全栈 AI 产品脚手架与模板库，通过单一入口文件 START.md 驱动生成基于 TanStack Start 与 Cloudflare Workers/D1/R2（使用官方 cf CLI，不依赖 wrangler）的 Web 应用，内置 Stripe/Dodo/Waffo 支付集成、10 套 DESIGN.md 主题、8 语框架、双语管理后台与可选 A7s Analytics 统计集成（第三方云托管、模型与支付费用另计）。官网：https://builder.a7s.ai/",
+    "image": "https://github.com/A7s-AI.png",
+    "category": [
+      "开发库"
+    ],
+    "id": "faa543bf-a312-4f10-87e6-ab954c325254",
+    "kind": "project"
+  },
+  {
     "url": "https://www.imagineyourbook.com/",
     "title": "ImagineYourBook",
     "type": "web",
