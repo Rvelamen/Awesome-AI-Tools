@@ -20042,5 +20042,16 @@
       "视频工具"
     ],
     "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
+  },
+  {
+    "url": "https://firstsales.io",
+    "title": "FirstSales",
+    "type": "web",
+    "description": "AI 冷邮件外联平台：查找并验证 B2B 潜在客户，为每位潜在客户起草一封邮件供人工审核，并通过已预热的邮箱发送。付费方案 $29/月起。",
+    "image": "https://firstsales.io/favicon.ico",
+    "category": [
+      "智能体"
+    ],
+    "id": "6978c9bb-392f-46c5-a52d-c9ce339f693f"
   }
 ]
