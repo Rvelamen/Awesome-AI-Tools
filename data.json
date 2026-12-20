@@ -20042,5 +20042,16 @@
       "视频工具"
     ],
     "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
+  },
+  {
+    "url": "https://agnost.ai",
+    "title": "Agnost AI",
+    "type": "web",
+    "description": "面向生产环境 AI Agent 的托管评测平台：读取 OpenTelemetry trace，用 LLM 评审按自然语言规则检查每一段对话，把失败案例变成评测数据集，并在 Pull Request 上以 CI 检查运行评测；有免费套餐（每月 100,000 个事件）。",
+    "image": "https://agnost.ai/favicon-48.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "2f8c5ffd-1576-4348-b1a5-d8106633189e"
   }
 ]
