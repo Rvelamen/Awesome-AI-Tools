@@ -7,7 +7,7 @@
 **See what AI can do — a discovery gallery of AI works and tools**
 
 LLMs / Agents / Coding / Image / Audio & Video<br>
-**57** playable AI works · **1779** AI tools · **44** open-source projects · **36** categories
+**57** playable AI works · **1779** AI tools · **45** open-source projects · **36** categories
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ If this list helps you, please Star it so more people and agents can discover it
@@ -1150,7 +1150,7 @@ Besides tools, the catalog includes **44** open-source projects, with cards show
 | Category | Count |
 | --- | ---: |
 | [Agent Skills](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/Agent%20技能/) | 10 |
-| [MCP Services](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/MCP%20服务/) | 17 |
+| [MCP Services](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/MCP%20服务/) | 18 |
 | [CLI Tools](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/CLI%20工具/) | 7 |
 | [Plugins & Extensions](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/插件与扩展/) | 5 |
 | [Agent Applications](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/代理应用/) | 3 |
