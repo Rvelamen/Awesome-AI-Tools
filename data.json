@@ -20122,5 +20122,17 @@
       "智能体"
     ],
     "id": "6978c9bb-392f-46c5-a52d-c9ce339f693f"
+  },
+  {
+    "url": "https://wizmade.si/",
+    "title": "Wizmade",
+    "type": "web",
+    "description": "一站式多模态 AI 创作工作台，整合 Seedance、Kling、Veo、Wan、MiniMax、GPT Image、Nano Banana、Seedream、Midjourney、FLUX 与 Suno 模型家族，提供免登录免费图生提示词、事前积分报价与失败自动退分；注册赠 60 永久积分，支持免订阅永久积分包及 12 USD/month 起订阅，另提供远程 MCP 服务。",
+    "image": "https://wizmade.si/brand/wizmade-social-1200x630.png",
+    "category": [
+      "视频工具",
+      "图像工具"
+    ],
+    "id": "a7f3c8e2-4b91-4d6e-9c12-8e5a1d4f7b09"
   }
 ]
