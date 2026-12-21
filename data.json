@@ -20189,5 +20189,16 @@
       "效能工具"
     ],
     "id": "923a7f89-b505-455e-8cb8-00cfc4f003eb"
+  },
+  {
+    "url": "https://www.linkedcamp.com/mcp",
+    "title": "LinkedCamp MCP",
+    "type": "mcp",
+    "description": "Hosted remote MCP server for LinkedCamp LinkedIn and email outreach. Build campaigns, manage lead lists and sequences, triage the unified inbox, and pull analytics from an AI assistant. 133 tools. Streamable HTTP at https://mcp.linkedcamp.com/mcp, with OAuth 2.1 + PKCE or an API key. Paid plans from $79/month; MCP access requires Pro or Agency.",
+    "image": "https://www.linkedcamp.com/mcp-icon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "d202314f-4cc9-4df0-93cd-a97728dc9bd1"
   }
 ]
