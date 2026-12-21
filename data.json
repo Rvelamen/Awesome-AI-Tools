@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://heavytoolz.com/tools/background-remover",
+    "title": "HeavyToolz Background Remover",
+    "type": "web",
+    "description": "免费在线移除图片背景，下载透明 PNG，无需注册",
+    "image": "",
+    "category": [
+      "背景消除"
+    ],
+    "id": "8f3a2c1e-4b5d-4e6f-8a9b-0c1d2e3f4a5b"
+  },
+  {
     "url": "https://pixmint.ai/",
     "title": "Pixmint (pixmint.ai)",
     "type": "web",
