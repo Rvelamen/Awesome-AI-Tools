@@ -20189,5 +20189,16 @@
       "效能工具"
     ],
     "id": "923a7f89-b505-455e-8cb8-00cfc4f003eb"
+  },
+  {
+    "url": "https://studio.acedata.cloud/",
+    "title": "Ace Data Cloud Studio",
+    "type": "web",
+    "description": "用参考商品照片生成和编辑图片，可在品牌工作台整理并分享创作流程。生成按用量计费。",
+    "image": "https://cdn.acedata.cloud/assets/logo.png",
+    "category": [
+      "商品图生成"
+    ],
+    "id": "ecc50acc-5b7a-57f5-81bc-143c96bc9eb5"
   }
 ]
