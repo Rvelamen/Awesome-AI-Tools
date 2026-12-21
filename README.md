@@ -533,7 +533,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Document Tools
 
-40 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/文档工具/)
+41 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/文档工具/)
 
 <table>
   <tr>

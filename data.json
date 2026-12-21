@@ -20156,5 +20156,16 @@
       "编程工具"
     ],
     "id": "7327062d-00ca-4782-9e52-c85a12bd45a4"
+  },
+  {
+    "url": "https://readhandwriting.com/",
+    "title": "ReadHandwriting",
+    "type": "web",
+    "description": "面向 10–100 页手写草稿、连笔书信与扫描 PDF 的批量手写转可编辑 Word（.docx）工具：浏览器本地分页去重、难辨字标注 [unclear] 防胡编并支持对照原图复核，边缘图片 24 小时删除（免登录每日 1 页免费预览，100 页一次买断 $9.90，无订阅）。",
+    "image": "https://img.readhandwriting.com/s_0d3s0y6k5f0r5j/icon-192.dad00e18d6.png",
+    "category": [
+      "文档工具"
+    ],
+    "id": "d076d81f-c275-5377-80f0-f79f14f74b30"
   }
 ]
