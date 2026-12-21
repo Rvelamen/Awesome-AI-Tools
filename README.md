@@ -153,7 +153,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Agents
 
-102 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/智能体/)
+103 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/智能体/)
 
 <table>
   <tr>
