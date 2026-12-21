@@ -20178,5 +20178,16 @@
       "编程工具"
     ],
     "id": "2f8c5ffd-1576-4348-b1a5-d8106633189e"
+  },
+  {
+    "url": "https://claudbar.com",
+    "title": "Claudbar",
+    "type": "plugin",
+    "description": "Chrome 和 Firefox 的 AI 侧边栏扩展：围绕当前网页聊天、总结文章、PDF 和视频、翻译页面，并用在本机运行的语音朗读；Agent 模式可浏览、点击和填写表单，在发送、发布或付款前会先征求用户同意。",
+    "image": "https://claudbar.com/icon-192.png",
+    "category": [
+      "效能工具"
+    ],
+    "id": "923a7f89-b505-455e-8cb8-00cfc4f003eb"
   }
 ]
