@@ -20189,5 +20189,16 @@
       "效能工具"
     ],
     "id": "923a7f89-b505-455e-8cb8-00cfc4f003eb"
+  },
+  {
+    "url": "https://kunavo.com/zh",
+    "title": "Kunavo",
+    "type": "web",
+    "description": "按用量计费的预付费模型网关，可用 OpenAI Chat Completions 或 Anthropic Messages 接入文本模型，并通过公开的 JSON 价目表查询各模型费率。",
+    "image": "https://kunavo.com/apple-icon",
+    "category": [
+      "编程工具"
+    ],
+    "id": "93a2758d-6316-4ddb-b933-fcf92568b9e7"
   }
 ]

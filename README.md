@@ -7,7 +7,7 @@
 **See what AI can do — a discovery gallery of AI works and tools**
 
 LLMs / Agents / Coding / Image / Audio & Video<br>
-**57** playable AI works · **1779** AI tools · **44** open-source projects · **36** categories
+**57** playable AI works · **1780** AI tools · **44** open-source projects · **36** categories
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ If this list helps you, please Star it so more people and agents can discover it
@@ -91,7 +91,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Coding Tools
 
-214 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
+215 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
 
 <table>
   <tr>
