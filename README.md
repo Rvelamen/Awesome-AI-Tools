@@ -1,5 +1,6 @@
 <div align="center">
 
+- [AI K-Stock Data](https://aikstockdata.com/en) — Free, keyless Korean stock data (KOSPI/KOSDAQ/KONEX T+1 settled closes & DART filings) as JSON/CSV and a remote MCP server (`https://mcp.aikstockdata.com/mcp`). No investment advice; non-commercial with attribution.
 # 🚀 Awesome AI Tools
 
 **English** ｜ [中文](./README.zh-CN.md)
