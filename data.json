@@ -20042,5 +20042,16 @@
       "视频工具"
     ],
     "id": "5442b3ef-40ea-451b-8a0a-6e0beae2d032"
+  },
+  {
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "title": "AI Panel",
+    "type": "web",
+    "description": "开源自托管 AI API 网关 / Token 中转站系统，Go（Kratos）+ React 开发，MIT 协议。兼容 OpenAI 与 Anthropic 接口并支持跨协议转换，多上游密钥池自动故障转移，按模型、分组和客户倍率计费，预付余额先冻结后结算，支持 RPM/TPM 限流，Docker 一键部署。",
+    "image": "https://ai.dtok.io/favicon.svg",
+    "category": [
+      "编程工具"
+    ],
+    "id": "f0e75722-0b64-4585-821f-a94c29b1a499"
   }
 ]
