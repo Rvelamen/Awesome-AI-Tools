@@ -20189,5 +20189,16 @@
       "效能工具"
     ],
     "id": "923a7f89-b505-455e-8cb8-00cfc4f003eb"
+  },
+  {
+    "url": "https://traxy.ai",
+    "title": "traxy",
+    "type": "mcp",
+    "description": "AI GTM engine for B2B teams with a hosted OAuth MCP server (https://api.traxy.ai/api/v1/mcp) and open-source plugin (https://github.com/traxy-ai/traxy-plugin) to find B2B leads, score ICP fit, and run LinkedIn and email outbound with human approval.",
+    "image": "https://traxy.ai/traxy-logo.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "b3e337d1-b35a-4c1f-a43c-14b2ae000694"
   }
 ]
