@@ -20189,5 +20189,16 @@
       "效能工具"
     ],
     "id": "923a7f89-b505-455e-8cb8-00cfc4f003eb"
+  },
+  {
+    "url": "https://b2binfluencer.marketing/for-agents/",
+    "title": "B2B Influencers",
+    "type": "mcp",
+    "description": "Search B2B newsletters, podcasts and creators by topic, check sponsor mentions against source material and compare published asking prices. The hosted MCP server supports read-only queries over Streamable HTTP without an API key.",
+    "image": "https://b2binfluencer.marketing/assets/apple-touch-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "962910b0-25c8-4196-92b4-6aa88a54e627"
   }
 ]
