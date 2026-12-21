@@ -7,7 +7,7 @@
 **AI 现在能做什么，一看便知：作品与工具的发现画廊**
 
 大语言模型 / Agent / 编程 / 图像 / 音视频<br>
-**57** 个可直接打开的 AI 作品 · **1768** 个 AI 工具 · **43** 个开源项目 · **36** 个分类
+**57** 个可直接打开的 AI 作品 · **1779** 个 AI 工具 · **44** 个开源项目 · **36** 个分类
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ 如果这份清单对你有帮助，欢迎 Star，让更多人和 Agent 发现它
@@ -91,7 +91,7 @@
 
 ### 编程工具
 
-共 211 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
+共 214 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
 
 <table>
   <tr>
@@ -189,7 +189,7 @@
 
 ### 效能工具
 
-共 90 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
+共 91 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
 
 <table>
   <tr>
@@ -235,7 +235,7 @@
 
 ### 视频工具
 
-共 280 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
+共 281 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
 
 <table>
   <tr>
@@ -739,7 +739,7 @@
 
 ### 背景消除
 
-共 33 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/背景消除/)
+共 34 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/背景消除/)
 
 <table>
   <tr>
@@ -1135,7 +1135,7 @@
 
 ## 开源项目
 
-除工具外另收录 **43** 个开源项目，卡片自动展示 star 数、语言与 license：[浏览全部](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
+除工具外另收录 **44** 个开源项目，卡片自动展示 star 数、语言与 license：[浏览全部](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
 | 项目分类 | 数量 |
 | --- | ---: |
 | [Agent 技能](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/Agent%20技能/) | 10 |
@@ -1143,7 +1143,7 @@
 | [CLI 工具](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/CLI%20工具/) | 7 |
 | [插件与扩展](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/插件与扩展/) | 5 |
 | [代理应用](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/代理应用/) | 3 |
-| [开发库](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/开发库/) | 1 |
+| [开发库](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/开发库/) | 2 |
 
 网站另设 [AI 作品](https://rvelamen.github.io/Awesome-AI-Tools/showcase/) 栏目：收录用 AI 模型直接生成的游戏、3D 世界与网页作品，每条附 GIF 预览与作者署名。
 

@@ -3,8 +3,8 @@
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
-    "description": "免费在线移除图片背景，下载透明 PNG，无需注册",
-    "image": "",
+    "description": "免费在线移除图片背景并下载全分辨率透明 PNG，无需注册、无水印；图片在浏览器本地处理，不会上传。",
+    "image": "https://heavytoolz.com/apple-touch-icon.png",
     "category": [
       "背景消除"
     ],
@@ -17592,7 +17592,7 @@
     "url": "https://github.com/A7s-AI/a7s-builder",
     "title": "A7s Builder",
     "type": "library",
-    "description": "面向编码代理（Codex、Orca、Claude Code、Antigravity 等）的全栈 AI 产品脚手架与模板库，通过单一入口文件 START.md 驱动生成基于 TanStack Start 与 Cloudflare Workers/D1/R2（使用官方 cf CLI，不依赖 wrangler）的 Web 应用，内置 Stripe/Dodo/Waffo 支付集成、10 套 DESIGN.md 主题、8 语框架、双语管理后台与可选 A7s Analytics 统计集成（第三方云托管、模型与支付费用另计）。官网：https://builder.a7s.ai/",
+    "description": "面向编码代理（Codex、Orca、Claude Code、Antigravity 等）的全栈 AI 产品脚手架：通过单一入口 START.md 生成基于 TanStack Start 与 Cloudflare Workers/D1/R2（用官方 cf CLI，不依赖 wrangler）的 Web 应用，内置 Stripe/Dodo/Waffo 支付、10 套 DESIGN.md 主题、8 种语言、双语管理后台与可选 A7s Analytics 集成（第三方云与模型费用另计）。",
     "image": "https://github.com/A7s-AI.png",
     "category": [
       "开发库"
@@ -20092,7 +20092,7 @@
     "url": "https://keenable.ai",
     "title": "Keenable",
     "type": "mcp",
-    "description": "Hosted MCP server for web search and page fetch, built for AI agents: search_web_pages returns ranked results with snippets, and fetch_page_content returns a page as clean markdown. Streamable HTTP at https://api.keenable.ai/mcp with a Keenable API key (KEENABLE_API_KEY); a keyless option at https://api.keenable.ai/mcp-public is also available. Also usable through the official @keenable/mcp stdio bridge, the keenable-cli and the Python and TypeScript SDKs.",
+    "description": "Hosted MCP server for web search and page fetch: search_web_pages returns ranked results with snippets and fetch_page_content returns clean markdown; a keyless /mcp-public endpoint is available, plus the official @keenable/mcp stdio bridge, CLI and Python/TypeScript SDKs.",
     "image": "https://keenable.ai/favicon.ico",
     "category": [
       "MCP 服务"
@@ -20103,7 +20103,7 @@
     "url": "https://freevideogenerator.app/",
     "title": "FreeVideoGenerator",
     "type": "web",
-    "description": "浏览器端多模型 AI 短视频生成工作台，支持 Seedance 2.5、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起）与 Remote MCP 接入，失败任务自动退还积分。",
+    "description": "浏览器端多模型 AI 短视频生成工作台，支持 Seedance 2.5、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 37 个视频模型，提供永久不过期的一次性积分包（$4.90 试水包起）与 Remote MCP 接入，失败任务自动退还积分。",
     "image": "https://asset.freevideogenerator.app/media/site-2026-10-18-v1/apple-touch-icon.png",
     "category": [
       "视频工具"
@@ -20114,7 +20114,7 @@
     "url": "https://aitrustlist.com/",
     "title": "AITrustList",
     "type": "web",
-    "description": "AITrustList 是一个免费的公开 AI 软件目录与市场情报平台。它按估算的月度网站流量与真实增长信号对 AI 工具排名，而不是投票数，因此排序反映的是实际采用情况而不是营销声量。每个条目都附有署名编辑撰写的优缺点与最后验证日期，帮助读者判断信息是否仍然准确。平台同时追踪 AppSumo、ProductCanyon 与 DealMirror 的终身优惠，并按任务与工作流整理工具条目。浏览完全免费，无需注册账号，也没有付费排名。站点由 Crownbyte LTD 运营。",
+    "description": "免费的 AI 软件目录与市场情报平台：按估算月访问量与增长信号而非投票数排名，每个条目附署名编辑的优缺点与最后验证日期，并追踪 AppSumo、ProductCanyon 与 DealMirror 的终身优惠，按任务整理条目；无需注册，赞助位不影响排名，由 Crownbyte LTD 运营。",
     "image": "https://aitrustlist.com/apple-touch-icon.png",
     "category": [
       "搜索引擎",
@@ -20127,7 +20127,7 @@
     "url": "https://firstsales.io",
     "title": "FirstSales",
     "type": "web",
-    "description": "AI 冷邮件外联平台：查找并验证 B2B 潜在客户，为每位潜在客户起草一封邮件供人工审核，并通过已预热的邮箱发送。付费方案 $29/月起。",
+    "description": "AI 冷邮件外联平台：AI 代理查找线索、为每位潜在客户撰写个性化邮件并跟进，草稿可在审批队列人工审核（也可开启自动发送），内置邮箱预热与名单清洗；$29/月起。",
     "image": "https://firstsales.io/favicon.ico",
     "category": [
       "智能体"
@@ -20138,7 +20138,7 @@
     "url": "https://wizmade.si/",
     "title": "Wizmade",
     "type": "web",
-    "description": "一站式多模态 AI 创作工作台，整合 Seedance、Kling、Veo、Wan、MiniMax、GPT Image、Nano Banana、Seedream、Midjourney、FLUX 与 Suno 模型家族，提供免登录免费图生提示词、事前积分报价与失败自动退分；注册赠 60 永久积分，支持免订阅永久积分包及 12 USD/month 起订阅，另提供远程 MCP 服务。",
+    "description": "一站式多模态 AI 创作工作台，整合 Seedance、Kling、Veo、Wan、MiniMax、GPT Image、Nano Banana、Seedream、FLUX 与 Suno 等模型，提供免登录免费的浏览器本地图生提示词、生成前积分报价与失败自动退分；新用户赠 60 永久积分，另有永久积分包及 $12/月起订阅，并提供远程 MCP 服务。",
     "image": "https://wizmade.si/brand/wizmade-social-1200x630.png",
     "category": [
       "视频工具",
@@ -20161,7 +20161,7 @@
     "url": "https://readhandwriting.com/",
     "title": "ReadHandwriting",
     "type": "web",
-    "description": "面向 10–100 页手写草稿、连笔书信与扫描 PDF 的批量手写转可编辑 Word（.docx）工具：浏览器本地分页去重、难辨字标注 [unclear] 防胡编并支持对照原图复核，边缘图片 24 小时删除（免登录每日 1 页免费预览，100 页一次买断 $9.90，无订阅）。",
+    "description": "面向 10–100 页手写草稿、连笔书信与扫描 PDF 的批量手写转可编辑 Word（.docx）工具：浏览器本地分页后上传识别，难辨字标注 [unclear] 并支持对照原图复核，上传图片 24 小时后自动删除（免登录每日 1 页免费预览，100 页一次买断 $9.90，无订阅）。",
     "image": "https://img.readhandwriting.com/s_0d3s0y6k5f0r5j/icon-192.dad00e18d6.png",
     "category": [
       "文档工具"
@@ -20183,7 +20183,7 @@
     "url": "https://claudbar.com",
     "title": "Claudbar",
     "type": "plugin",
-    "description": "Chrome 和 Firefox 的 AI 侧边栏扩展：围绕当前网页聊天、总结文章、PDF 和视频、翻译页面，并用在本机运行的语音朗读；Agent 模式可浏览、点击和填写表单，在发送、发布或付款前会先征求用户同意。",
+    "description": "Chrome 和 Firefox 的 AI 侧边栏扩展：围绕当前网页聊天、总结文章、PDF 与视频（带时间戳）、整页翻译 140 种语言，并支持语音朗读与 Bar Live 语音对话；Agent 模式可浏览、点击和填写表单，在发送、发布或付款前会先征求用户同意。",
     "image": "https://claudbar.com/icon-192.png",
     "category": [
       "效能工具"

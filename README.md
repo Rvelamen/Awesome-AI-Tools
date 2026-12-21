@@ -7,7 +7,7 @@
 **See what AI can do — a discovery gallery of AI works and tools**
 
 LLMs / Agents / Coding / Image / Audio & Video<br>
-**57** playable AI works · **1768** AI tools · **43** open-source projects · **36** categories
+**57** playable AI works · **1779** AI tools · **44** open-source projects · **36** categories
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ If this list helps you, please Star it so more people and agents can discover it
@@ -91,7 +91,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Coding Tools
 
-211 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
+214 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/编程工具/)
 
 <table>
   <tr>
@@ -189,7 +189,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Productivity
 
-90 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
+91 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
 
 <table>
   <tr>
@@ -245,7 +245,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Video Tools
 
-280 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
+281 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/视频工具/)
 
 <table>
   <tr>
@@ -1145,7 +1145,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ## Open-Source Projects
 
-Besides tools, the catalog includes **43** open-source projects, with cards showing stars, language and license automatically: [Browse all](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
+Besides tools, the catalog includes **44** open-source projects, with cards showing stars, language and license automatically: [Browse all](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
 
 | Category | Count |
 | --- | ---: |
@@ -1154,7 +1154,7 @@ Besides tools, the catalog includes **43** open-source projects, with cards show
 | [CLI Tools](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/CLI%20工具/) | 7 |
 | [Plugins & Extensions](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/插件与扩展/) | 5 |
 | [Agent Applications](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/代理应用/) | 3 |
-| [Dev Libraries](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/开发库/) | 1 |
+| [Dev Libraries](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/开发库/) | 2 |
 
 The website also has an [AI Works](https://rvelamen.github.io/Awesome-AI-Tools/showcase/) section: games, 3D worlds and web pages generated directly by AI models, each with a GIF preview and creator credit.
 
