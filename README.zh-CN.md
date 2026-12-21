@@ -189,7 +189,7 @@
 
 ### 效能工具
 
-共 89 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
+共 90 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
 
 <table>
   <tr>
@@ -451,7 +451,7 @@
 
 ### 搜索引擎
 
-共 52 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/搜索引擎/)
+共 53 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/搜索引擎/)
 
 <table>
   <tr>
@@ -991,7 +991,7 @@
 
 ### 学习网站
 
-共 31 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/学习网站/)
+共 32 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/学习网站/)
 
 <table>
   <tr>

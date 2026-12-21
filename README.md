@@ -189,7 +189,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Productivity
 
-89 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
+90 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
 
 <table>
   <tr>
@@ -461,7 +461,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Search Engines
 
-52 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/搜索引擎/)
+53 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/搜索引擎/)
 
 <table>
   <tr>
@@ -1001,7 +1001,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Learning Resources
 
-31 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/学习网站/)
+32 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/学习网站/)
 
 <table>
   <tr>
