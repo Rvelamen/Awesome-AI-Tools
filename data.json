@@ -20189,5 +20189,17 @@
       "效能工具"
     ],
     "id": "923a7f89-b505-455e-8cb8-00cfc4f003eb"
+  },
+  {
+    "url": "https://beautyface.app/",
+    "title": "Beautyface",
+    "type": "web",
+    "description": "AI 人像与头像工具：上传自拍即可生成影棚级职业头像与形象照，也可按文字描述换背景、换装、修饰肤质与重新打光。",
+    "image": "https://beautyface.app/apple-touch-icon.png",
+    "category": [
+      "图片插画生成",
+      "图像工具"
+    ],
+    "id": "50c469b1-bdc1-4d26-9401-866a54392622"
   }
 ]
