@@ -20278,5 +20278,16 @@
       "MCP 服务"
     ],
     "id": "962910b0-25c8-4196-92b4-6aa88a54e627"
+  },
+  {
+    "url": "https://seonix.ai/mcp",
+    "title": "Seonix",
+    "type": "mcp",
+    "description": "面向网站 SEO 的托管 MCP 服务：让 AI 智能体查看站点体检结果与修复计划、Search Console 和 GA4 数据、关键词研究与内容计划，并为文章评分、发布到已连接的网站；OAuth 2.1 登录，提供免费方案。",
+    "image": "https://seonix.ai/favicon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "07d96d60-5989-4795-adea-60c346d5a100"
   }
 ]
