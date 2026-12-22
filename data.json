@@ -3498,6 +3498,18 @@
     "kind": "project"
   },
   {
+    "url": "https://github.com/trustabl/agent-reliability-analyzer",
+    "title": "Agent Reliability Analyzer",
+    "description": "用确定性规则扫描 AI 代理和 MCP 服务器代码中的可靠性与安全配置问题（覆盖 9 个代理 SDK、7 种语言），并以定向编辑应用建议的修复；扫描在本地运行，不上传代码，也不调用 LLM",
+    "image": "https://github.com/trustabl.png",
+    "category": [
+      "CLI 工具"
+    ],
+    "type": "cli",
+    "id": "86cfefea-8e7a-4a35-ba47-cdd3f2cdbb99",
+    "kind": "project"
+  },
+  {
     "url": "https://github.com/Ducksss/codex-profiles",
     "title": "codex-profiles",
     "description": "切换命名的 Codex CLI 配置，并在 macOS 上启动具有独立本地状态的 ChatGPT 桌面窗口",
