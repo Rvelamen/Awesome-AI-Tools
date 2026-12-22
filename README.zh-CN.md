@@ -271,7 +271,7 @@
 
 ### 图像工具
 
-共 119 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
+共 120 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图像工具/)
 
 <table>
   <tr>
@@ -307,7 +307,7 @@
 
 ### 图片插画生成
 
-共 86 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图片插画生成/)
+共 87 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图片插画生成/)
 
 <table>
   <tr>
