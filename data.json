@@ -20278,5 +20278,16 @@
       "MCP 服务"
     ],
     "id": "962910b0-25c8-4196-92b4-6aa88a54e627"
+  },
+  {
+    "url": "https://maestrogtm.com/b2b-ad-library/connect/",
+    "title": "Maestro B2B Ad Library",
+    "type": "mcp",
+    "description": "Search LinkedIn and Meta ads by advertiser, keyword or format and compare offers across brands. This hosted MCP server supports read-only searches over Streamable HTTP without an API key.",
+    "image": "https://maestrogtm.com/assets/maestro-icon.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "383615b2-f40e-4356-b673-730018b23fa0"
   }
 ]
