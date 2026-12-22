@@ -1,5 +1,15 @@
 [
   {
+        "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+    "title": "Claude Limit Saver",
+    "type": "cli",
+    "description": "Rust CLI that compresses LLM prompts locally, estimates tokens, dedupes logs, compacts JSON, and tracks usage budgets.",
+    "image": "",
+    "category": ["CLI 工具"],
+    "kind": "project",
+    "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
