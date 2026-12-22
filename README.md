@@ -1145,13 +1145,13 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ## Open-Source Projects
 
-Besides tools, the catalog includes **45** open-source projects, with cards showing stars, language and license automatically: [Browse all](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
+Besides tools, the catalog includes **46** open-source projects, with cards showing stars, language and license automatically: [Browse all](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
 
 | Category | Count |
 | --- | ---: |
 | [Agent Skills](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/Agent%20技能/) | 10 |
 | [MCP Services](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/MCP%20服务/) | 18 |
-| [CLI Tools](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/CLI%20工具/) | 7 |
+| [CLI Tools](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/CLI%20工具/) | 8 |
 | [Plugins & Extensions](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/插件与扩展/) | 5 |
 | [Agent Applications](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/代理应用/) | 3 |
 | [Dev Libraries](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/开发库/) | 2 |
