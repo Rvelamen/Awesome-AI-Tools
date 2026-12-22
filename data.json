@@ -20278,5 +20278,16 @@
       "MCP 服务"
     ],
     "id": "962910b0-25c8-4196-92b4-6aa88a54e627"
+  },
+  {
+    "url": "https://allaiforms.com",
+    "title": "ALL AI FORMS",
+    "type": "mcp",
+    "description": "Hosted remote MCP server (https://allaiforms.com/mcp) and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links.",
+    "image": "https://allaiforms.com/favicon.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "50b9e22c-c885-43c3-ab72-4b01bcc1e311"
   }
 ]
