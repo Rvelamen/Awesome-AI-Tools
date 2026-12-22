@@ -713,7 +713,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 
 ### Product Images
 
-36 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/商品图生成/)
+37 tools · [View all](https://rvelamen.github.io/Awesome-AI-Tools/category/商品图生成/)
 
 <table>
   <tr>
