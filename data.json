@@ -20235,5 +20235,16 @@
       "图像工具"
     ],
     "id": "50c469b1-bdc1-4d26-9401-866a54392622"
+  },
+  {
+    "url": "https://free-quota-radar.pages.dev/",
+    "title": "免费AI额度雷达",
+    "type": "web",
+    "description": "Hand-verified directory of free AI API quotas, marking tested vs official-only claims, no-card status, reset times and pitfalls. Chinese UI.",
+    "image": "",
+    "category": [
+      "效能工具"
+    ],
+    "id": "4e1ce50a-35e9-4624-af80-87023160b682"
   }
 ]
