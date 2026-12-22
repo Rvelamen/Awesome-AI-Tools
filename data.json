@@ -20278,5 +20278,16 @@
       "MCP 服务"
     ],
     "id": "962910b0-25c8-4196-92b4-6aa88a54e627"
+  },
+  {
+    "url": "https://theaiworldnetwork.com",
+    "title": "AI Fusion One",
+    "type": "mcp",
+    "description": "Hosted remote MCP server (https://theaiworldnetwork.com/mcp, 31 core tools) and pay-per-call API with 366 live services for source-attributed company and product lookups, supplier verification and public-data checks. 3 free trial calls a day; paid calls use x402 USDC on Base or prepaid credits.",
+    "image": "https://theaiworldnetwork.com/logo.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "75b09246-0281-4847-9d61-5ddf489f54ad"
   }
 ]
