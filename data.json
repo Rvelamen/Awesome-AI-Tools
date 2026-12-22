@@ -20366,5 +20366,16 @@
       "MCP 服务"
     ],
     "id": "50b9e22c-c885-43c3-ab72-4b01bcc1e311"
+  },
+  {
+    "url": "https://www.lodol.com/product/build-with-ai",
+    "title": "Lodol",
+    "type": "mcp",
+    "description": "Hosted MCP server for Lodol, a workflow automation platform. Ask Claude, ChatGPT or Cursor to build, run and fix workflows that run on a schedule or when something happens in another app, and follow each run step by step. Streamable HTTP at https://mcp.lodol.com/mcp with OAuth or a workspace API key.",
+    "image": "https://www.lodol.com/icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "93a2d5a6-6ea3-4d27-8806-c28318f4fc42"
   }
 ]
