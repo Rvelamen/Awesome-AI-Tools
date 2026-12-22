@@ -7,7 +7,7 @@
 **AI 现在能做什么，一看便知：作品与工具的发现画廊**
 
 大语言模型 / Agent / 编程 / 图像 / 音视频<br>
-**57** 个可直接打开的 AI 作品 · **1780** 个 AI 工具 · **44** 个开源项目 · **36** 个分类
+**57** 个可直接打开的 AI 作品 · **1786** 个 AI 工具 · **45** 个开源项目 · **36** 个分类
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/Rvelamen/Awesome-AI-Tools?style=social)](https://github.com/Rvelamen/Awesome-AI-Tools)
 
 ⭐ 如果这份清单对你有帮助，欢迎 Star，让更多人和 Agent 发现它
@@ -127,7 +127,7 @@
 
 ### MCP 服务
 
-共 37 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
+共 39 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/MCP 服务/)
 
 <table>
   <tr>
@@ -189,7 +189,7 @@
 
 ### 效能工具
 
-共 91 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
+共 92 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/效能工具/)
 
 <table>
   <tr>
@@ -307,7 +307,7 @@
 
 ### 图片插画生成
 
-共 87 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图片插画生成/)
+共 86 个 · [查看全部](https://rvelamen.github.io/Awesome-AI-Tools/category/图片插画生成/)
 
 <table>
   <tr>
@@ -1135,7 +1135,7 @@
 
 ## 开源项目
 
-除工具外另收录 **44** 个开源项目，卡片自动展示 star 数、语言与 license：[浏览全部](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
+除工具外另收录 **45** 个开源项目，卡片自动展示 star 数、语言与 license：[浏览全部](https://rvelamen.github.io/Awesome-AI-Tools/projects/)
 | 项目分类 | 数量 |
 | --- | ---: |
 | [Agent 技能](https://rvelamen.github.io/Awesome-AI-Tools/projects/category/Agent%20技能/) | 10 |
