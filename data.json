@@ -1,15 +1,5 @@
 [
   {
-        "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
-    "title": "Claude Limit Saver",
-    "type": "cli",
-    "description": "Rust CLI that compresses LLM prompts locally, estimates tokens, dedupes logs, compacts JSON, and tracks usage budgets.",
-    "image": "",
-    "category": ["CLI 工具"],
-    "kind": "project",
-    "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
-  },
-  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
@@ -20316,7 +20306,7 @@
     "url": "https://60db.ai/",
     "title": "60db",
     "type": "web",
-    "description": "语音 AI 平台：文字转语音支持 30 种语言和 500 多种声音，语音转文字支持 40 多种语言并可区分说话人，另有声音克隆、AI 配音、语音代理和电话接入。提供 API，免费方案含 3,000 点数，付费方案每月 6 美元起。",
+    "description": "语音 AI 平台：文字转语音支持 30 种语言和 500 多种声音，语音转文字支持 40 多种语言并可区分说话人，另有声音克隆、AI 配音、语音代理和电话接入。提供 API，有免费方案与按量付费方案。",
     "image": "https://60db.ai/favicon.ico",
     "category": [
       "音频工具"
@@ -20327,7 +20317,7 @@
     "url": "https://seonix.ai/mcp",
     "title": "Seonix",
     "type": "mcp",
-    "description": "面向网站 SEO 的托管 MCP 服务：让 AI 智能体查看站点体检结果与修复计划、Search Console 和 GA4 数据、关键词研究与内容计划，并为文章评分、发布到已连接的网站；OAuth 2.1 登录，提供免费方案。",
+    "description": "面向网站 SEO 的托管 MCP 服务：让 AI 智能体查看站点体检结果与修复计划、Search Console 和 GA4 数据、关键词研究与内容计划，并为文章评分、发布到已连接的网站；OAuth 2.1 登录，部分工具需付费方案。",
     "image": "https://seonix.ai/favicon-512.png",
     "category": [
       "MCP 服务"
@@ -20349,7 +20339,7 @@
     "url": "https://theaiworldnetwork.com",
     "title": "AI Fusion One",
     "type": "mcp",
-    "description": "Hosted remote MCP server (https://theaiworldnetwork.com/mcp, 31 core tools) and pay-per-call API with 366 live services for source-attributed company and product lookups, supplier verification and public-data checks. 3 free trial calls a day; paid calls use x402 USDC on Base or prepaid credits.",
+    "description": "Hosted remote MCP server (31 core tools on the default profile) and pay-per-call API with 366 services for source-attributed company and product lookups, supplier verification and public-data checks. A few trial calls per day at no charge; paid calls by prepaid credits or x402 USDC on Base.",
     "image": "https://theaiworldnetwork.com/logo.png",
     "category": [
       "MCP 服务"
@@ -20360,7 +20350,7 @@
     "url": "https://allaiforms.com",
     "title": "ALL AI FORMS",
     "type": "mcp",
-    "description": "Hosted remote MCP server (https://allaiforms.com/mcp) and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links.",
+    "description": "Hosted remote MCP server (https://allaiforms.com/mcp) and keyless read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links.",
     "image": "https://allaiforms.com/favicon.svg",
     "category": [
       "MCP 服务"
@@ -20413,5 +20403,17 @@
     ],
     "kind": "project",
     "id": "500924ef-eddf-481f-873e-3df2f56a5b15"
+  },
+  {
+    "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+    "title": "Claude Limit Saver",
+    "type": "cli",
+    "description": "Rust CLI that compresses LLM prompts locally, estimates tokens, dedupes logs, compacts JSON, and tracks usage budgets.",
+    "image": "https://github.com/aaqilmohamedkt.png",
+    "category": [
+      "CLI 工具"
+    ],
+    "kind": "project",
+    "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
   }
 ]
