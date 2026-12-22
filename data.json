@@ -20278,5 +20278,16 @@
       "MCP 服务"
     ],
     "id": "962910b0-25c8-4196-92b4-6aa88a54e627"
+  },
+  {
+    "url": "https://aikstockdata.com",
+    "title": "AI K-Stock Data",
+    "type": "mcp",
+    "description": "Remote MCP server and JSON/CSV API for South Korean equities: T+1 confirmed closing prices for 2,773 KOSPI, KOSDAQ and KONEX listings, DART regulatory filings with receipt time and session, earnings and daily price history. Keyless, no signup.",
+    "image": "https://aikstockdata.com/img/logo_mark.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "d691726a-0977-4b2e-a8fe-c530f9d8cb9d"
   }
 ]
