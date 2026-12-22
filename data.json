@@ -20377,5 +20377,41 @@
       "MCP 服务"
     ],
     "id": "93a2d5a6-6ea3-4d27-8806-c28318f4fc42"
+  },
+  {
+    "url": "https://github.com/pzzaworks/trodden",
+    "title": "Trodden",
+    "type": "cli",
+    "description": "读取编程智能体的会话日志，找出智能体找过却不存在的文件，并写下指向真实文件的路标",
+    "image": "https://trodden.pzza.works/og-image.png",
+    "category": [
+      "CLI 工具"
+    ],
+    "kind": "project",
+    "id": "4a4d3bee-9570-441f-bb71-71549a86d57d"
+  },
+  {
+    "url": "https://github.com/pzzaworks/byheart",
+    "title": "Byheart",
+    "type": "cli",
+    "description": "区分编程智能体查阅过的代码与凭记忆写出的代码，并对照已安装的包检查凭记忆写出的导入",
+    "image": "https://byheart.pzza.works/og-image.png",
+    "category": [
+      "CLI 工具"
+    ],
+    "kind": "project",
+    "id": "d373230d-8336-49bb-aa4c-e3f0715f9d05"
+  },
+  {
+    "url": "https://github.com/pzzaworks/unsaid",
+    "title": "Unsaid",
+    "type": "cli",
+    "description": "把同一个提示词交给多个编程智能体，或多次交给同一个智能体，并列出提示词没有说明的决定",
+    "image": "https://unsaid.pzza.works/og-image.png",
+    "category": [
+      "CLI 工具"
+    ],
+    "kind": "project",
+    "id": "500924ef-eddf-481f-873e-3df2f56a5b15"
   }
 ]
