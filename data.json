@@ -20067,6 +20067,18 @@
     "kind": "project"
   },
   {
+    "url": "https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server",
+    "title": "QuantDinger MCP",
+    "type": "mcp",
+    "description": "连接 QuantDinger 后端，用只读令牌对比历史回测，核对策略参数、手续费与滑点假设。",
+    "image": "https://github.com/OpenByteInc.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "kind": "project",
+    "id": "2a9fbfb9-504e-498b-83ef-47acdcb51ba6"
+  },
+  {
     "url": "https://marly.studio",
     "title": "Marly Studio",
     "type": "web",
