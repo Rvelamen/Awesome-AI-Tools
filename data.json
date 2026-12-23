@@ -18423,6 +18423,17 @@
     "id": "a5e44471-cedf-430a-a433-87be6b752168"
   },
   {
+    "url": "https://www.mooncatcherwire.com/agents/",
+    "title": "Mooncatcher Wire",
+    "type": "mcp",
+    "description": "Hosted MCP server for live crypto news ranked by market impact, with search, topic pages, a daily AI digest and trading Signals. Remote Streamable HTTP at https://www.mooncatcherwire.com/mcp, no API key required. Source: https://github.com/TEA-Core/mooncatcherwire-mcp",
+    "image": "https://www.mooncatcherwire.com/icon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "ebfe30c4-2f92-456d-ad90-da88096cf497"
+  },
+  {
     "url": "https://vaneform.com/mcp",
     "title": "Vaneform",
     "type": "mcp",
