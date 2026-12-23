@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+    "title": "Autotouch AI",
+    "type": "mcp",
+    "description": "Hosted remote MCP server for Autotouch AI (Streamable HTTP at https://app.autotouch.ai/api/connected-apps/mcp with OAuth). Research B2B accounts, enrich contacts via 5-provider verified email and mobile waterfall, build Research Tables, and manage multichannel outbound sequences from Claude, ChatGPT, or Cursor.",
+    "image": "https://www.autotouch.ai/apple-touch-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "79714b0a-304b-4ef3-9520-94b92ac2a06e"
   }
 ]
