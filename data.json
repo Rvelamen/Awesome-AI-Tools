@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://imixai.xyz/",
+    "title": "MixAI",
+    "type": "web",
+    "description": "面向开发者的多模型 API 网关，可按模型查看支持的接口格式，比较不同分组的价格，并通过 OpenAI 或 Anthropic 兼容接口调用模型。",
+    "image": "https://imixai.xyz/brand/imixai.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "b56f4edc-bf20-4e18-bd47-d2c21b018140"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
