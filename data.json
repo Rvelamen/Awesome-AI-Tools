@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://everydaytoolz.com/ai-prompt-generator",
+    "title": "AI Prompt Generator by Everyday Tools",
+    "type": "web",
+    "description": "Builds structured, ready-to-paste prompts for ChatGPT, Claude, Gemini and Midjourney from templates and frameworks (CO-STAR, RISEN, RTF); runs in the browser, no account needed.",
+    "image": "",
+    "category": [
+      "提示词工程"
+    ],
+    "id": "c01ea944-726e-421c-abab-b710200f6a73"
   }
 ]
