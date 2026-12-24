@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://www.cscxigua.com/",
+    "title": "水果 AI 中转站",
+    "type": "web",
+    "description": "按量计费的预付费 AI 模型 API 中转站，通过 OpenAI 兼容或 Anthropic 兼容接口，用一个密钥调用 Claude、GPT、Gemini、DeepSeek 等模型。",
+    "image": "https://www.cscxigua.com/assets/fruit-mark-cups.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "4fb77d58-ddf6-4618-9f4a-4b38cf108b6b"
   }
 ]
