@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://www.seeles.ai/mcp",
+    "title": "Seele MCP",
+    "type": "mcp",
+    "description": "通过 Claude Code、Codex 或 Cursor 创建游戏、查询构建进度，并在同一项目中根据试玩反馈修改玩法。连接需要 Seele API 密钥，查询进度免费，生成和修改项目消耗 Koin。",
+    "image": "https://raw.githubusercontent.com/SeeleAI/seele-mcp/v1.0.1/assets/icon.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "7179f10b-5e17-4275-a573-915909531613"
   }
 ]
