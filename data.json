@@ -20415,5 +20415,55 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://heycue.io",
+    "title": "Cue by Sophon",
+    "type": "app",
+    "description": "面向 macOS 与 Windows 的端侧 AI 语音与会议助手，支持无机器人本地会议转录、一键语音输入与端侧 Gemma 4 润色，提供永久免费档。",
+    "image": "https://heycue.io/favicon.ico",
+    "category": [
+      "会议工具",
+      "效能工具"
+    ],
+    "id": "e3eca129-1af9-4f6f-a970-39bf59eb91bd"
+  },
+  {
+    "url": "https://cueoffice.ai",
+    "title": "Cue Office",
+    "type": "app",
+    "description": "面向 Windows 与 macOS 的一体化本地 Office 与 PDF 套件，免费本地浏览 DOCX/XLSX/PPTX/PDF，可选高级编辑与 AI 文档助手。",
+    "image": "https://cueoffice.ai/favicon.ico",
+    "category": [
+      "文档工具",
+      "效能工具"
+    ],
+    "id": "282f44cf-d6ea-4699-bb2d-25c9eef153ab"
+  },
+  {
+    "url": "https://sophoninc.com/pdf-ai",
+    "title": "PDF AI",
+    "type": "app",
+    "description": "将 PDF 与学习研究文档转换为 AI 播客、结构化笔记与可视化摘要（Google Play 100 万+安装，支持 iOS 与 Android）。",
+    "image": "https://sophoninc.com/favicon.ico",
+    "category": [
+      "文档工具",
+      "学习网站"
+    ],
+    "id": "31df550f-1362-4ee0-87f0-61c9dd486830"
+  },
+  {
+    "url": "https://github.com/Sophon-LLC/sophon-mcp",
+    "title": "Sophon MCP",
+    "type": "mcp",
+    "description": "零外部依赖 MIT 开源本地 MCP 服务、Agent Skill、CLI、GitHub Action 与 pre-commit 钩子，离线检测 PDF 黑框伪涂黑漏字与隐藏元数据。",
+    "image": "https://github.com/Sophon-LLC.png",
+    "category": [
+      "MCP 服务",
+      "CLI 工具",
+      "Agent 技能"
+    ],
+    "kind": "project",
+    "id": "4c4cbaea-5ec3-4ac8-bc88-35420f08da08"
   }
 ]
