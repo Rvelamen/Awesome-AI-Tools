@@ -20415,5 +20415,17 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://screentell.com/",
+    "title": "Screentell",
+    "type": "web",
+    "description": "浏览器端屏幕录制与剪辑工作室：录制屏幕、摄像头与麦克风，在浏览器内完成剪切、裁剪、调速、聚焦缩放、3D 运镜与贴纸标注，素材存本地，可导出标准视频格式。",
+    "image": "https://screentell.com/apple-touch-icon.png",
+    "category": [
+      "效能工具",
+      "视频工具"
+    ],
+    "id": "35a885b8-5649-4f60-8774-1d9b6f784496"
   }
 ]
