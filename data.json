@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://sebaioffical.lovable.app",
+    "title": "Seb AI",
+    "type": "web",
+    "description": "Seb AI Inc free AI chat, no sign-up; free S1 Mini, S1, S1 Pro, S2 Coder, S3; premium S4, S4.1; API, tools, reasoning",
+    "image": "",
+    "category": [
+      "聊天助手"
+    ],
+    "id": "5eb1a100-2026-4a24-9c00-000000000001"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
