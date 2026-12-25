@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://unhidea.com/en/mcp",
+    "title": "Unhidea Research MCP",
+    "type": "mcp",
+    "description": "Strictly read-only remote Streamable HTTP MCP v2.0 server at https://mcp.unhidea.com/mcp (OAuth 2.0 + PKCE research:read scope or Bearer key) with 11 tools and 8 prompts for institutional equity research commentary, cross-bank briefings, live market flash, calendars, U.S. Congress trades, and SPX options stress.",
+    "image": "https://unhidea.com/apple-touch-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "2fbfb0c3-beb6-4fce-aee6-89dfb07a361d"
   }
 ]
