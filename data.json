@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://mentionsapi.com",
+    "title": "MentionsAPI",
+    "type": "mcp",
+    "description": "Hosted MCP server and REST API that check whether ChatGPT, Gemini, Perplexity, Copilot, Grok, Claude and Google AI answers mention a brand, where it ranks and which sources they cite. OAuth sign-in; 300 trial credits, then paid plans.",
+    "image": "https://mentionsapi.com/logo.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "bc42d46e-f6d2-4f9d-9c6f-5de09174d35f"
   }
 ]
