@@ -20415,5 +20415,17 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://matlack.io/",
+    "title": "Matlack",
+    "type": "web",
+    "description": "创建报价和提案，收集电子签名，或发送 PDF 供签署。托管 MCP 服务支持准备草稿和查看签署状态，发送前由用户审核并确认。",
+    "image": "https://matlack.io/brand/matlack-logo.png",
+    "category": [
+      "文档工具",
+      "MCP 服务"
+    ],
+    "id": "3e900cca-93cb-48cf-8886-df998e113fa5"
   }
 ]
