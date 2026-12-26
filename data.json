@@ -20281,6 +20281,17 @@
     "id": "93a2758d-6316-4ddb-b933-fcf92568b9e7"
   },
   {
+    "url": "https://droprouter.com",
+    "title": "DropRouter",
+    "type": "web",
+    "description": "预付费的多模型 API，可用 OpenAI 或 Anthropic 客户端调用 GPT、Claude、Gemini 等文本、图像和视频模型，并显示每个模型的实时价格。",
+    "image": "https://droprouter.com/apple-touch-icon.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "1398491e-57e9-4bc9-b045-fae22b3b245a"
+  },
+  {
     "url": "https://b2binfluencer.marketing/for-agents/",
     "title": "B2B Influencers",
     "type": "mcp",
