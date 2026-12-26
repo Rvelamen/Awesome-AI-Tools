@@ -20415,5 +20415,17 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://github.com/apidly-ltd/apidly-mcp",
+    "title": "Apidly MCP Server",
+    "type": "mcp",
+    "description": "开源 MCP 服务器，让 AI 代理在 Apidly Cloud 上列出、启动和停止 GPU 服务器，并受支出上限和最长运行时间等规则约束",
+    "image": "https://github.com/apidly-ltd.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "kind": "project",
+    "id": "54bbc4e4-8666-4720-8ed7-73ee186a5bba"
   }
 ]
