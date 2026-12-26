@@ -20415,5 +20415,17 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://github.com/zhexusun10/pi-n",
+    "title": "pi-n",
+    "type": "app",
+    "description": "基于 Pi 的本地桌面端 AI 编程工作台，精简系统提示词，支持后台 Bash 和 Code Mode 脚本。可用一个 Pi 编码，也可把任务编译成多个 Pi 并行执行，通过 Git 工作区交接代码。",
+    "image": "https://raw.githubusercontent.com/zhexusun10/pi-n/v2.9.1/src-tauri/icons/128x128.png",
+    "category": [
+      "代理应用"
+    ],
+    "kind": "project",
+    "id": "acfaac37-981f-469f-9b0d-322767639998"
   }
 ]
