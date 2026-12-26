@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+{
+    "url": "https://shukaplanet.com/",
+    "title": "数卡星球 Shuka Planet",
+    "type": "web",
+    "description": "每日更新的 AI 订阅比价站（ChatGPT Plus、Claude Pro、Gemini 等），区分带质保直充与裸低价/成品号，附付款失败排障指南，开放免费 JSON/CSV 价格数据；站长自营店单独标注披露。",
+    "image": "https://shukaplanet.com/assets/og-card.png",
+    "category": [
+      "效能工具"
+    ],
+    "id": "f6bc043f-6a44-4ee7-a7f0-110c4ff13a42"
   }
 ]
