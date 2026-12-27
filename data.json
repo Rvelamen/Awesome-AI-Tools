@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://dataroute.dev",
+    "title": "DataRoute",
+    "type": "mcp",
+    "description": "Unified public data API gateway and hosted Streamable HTTP MCP hub (https://dataroute.dev/mcp) covering 20 live routes across Social (X, Reddit, YouTube, TikTok, Instagram), Sites (DNS/TLS/RDAP, Tranco/Majestic ranks), Web Capture (Markdown, screenshots, dossiers, structured extraction), and Search (autocomplete, Google SERP) with HTTP 200-only USD billing.",
+    "image": "https://dataroute.dev/favicon.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "2cb0380b-bf12-48f2-b53a-3e1e31818950"
   }
 ]
