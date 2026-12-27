@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://taskhold.com/api/mcp",
+    "title": "Taskhold",
+    "type": "mcp",
+    "description": "Taskhold (taskhold.com) is a hosted task list shared by a person and their AI coding agents. You add tasks in the web app. Claude Code, Cursor, Codex and other MCP agents pick them up, plan steps and report progress, and you watch it all on a live board. $12 per month. One plan, Pro: $12 per month or $120 per year per person, with a 7-day trial (card required up front). No free plan.",
+    "image": "https://taskhold.com/icon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "b9075d8e-8d34-4dea-883c-ede086e10d10"
   }
 ]
