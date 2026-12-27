@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://bankbridge.money/api/mcp",
+    "title": "BankBridge",
+    "type": "mcp",
+    "description": "BankBridge gives Claude, ChatGPT, Cursor and any MCP agent read-only access to your bank, card and brokerage accounts. Live on every call, nothing stored. $5 a month per connected bank. $5/month or $50/year per connected bank. Paid only, no trial. Cancel any time. A demo with sample data needs no signup.",
+    "image": "https://bankbridge.money/icon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "b560cad1-19f9-4455-8a1b-7eedad54b328"
   }
 ]
