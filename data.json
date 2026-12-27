@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://www.sofia-post.com/en/ai-agents",
+    "title": "Sofia MCP",
+    "type": "web",
+    "description": "通过托管的 MCP 服务选择素材、起草社交媒体帖子、安排发布时间并查看已连接账号的表现。",
+    "image": "https://www.sofia-post.com/images/logo-mark.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "7fc61ab9-9422-4e81-9418-61c0553d94ca"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
