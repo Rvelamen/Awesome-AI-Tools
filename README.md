@@ -150,6 +150,7 @@ Games, 3D worlds and web pages built entirely by AI — open and play them right
 </table>
 
 ---
+- [IPtorch](https://iptorch.com/free-patent-search-connector) - Mechanical patent prior-art search MCP server (free open search endpoint) and pay-per-run US/EP claim charts.
 
 ### Agents
 
