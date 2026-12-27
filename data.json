@@ -20415,5 +20415,17 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+    {
+    "url": "https://notch.website/",
+    "title": "Notchi",
+    "type": "app",
+    "description": "Mac 刘海与菜单栏里的 personal AI：一条连续对话带记忆、提醒与网页搜索，可连接 Calendar、Mail、Gmail、Slack 等 50+ 应用；聊天数据存本地、无需账号，可自带模型 API key。开源（MIT），macOS 14+；2026-12-31 前下载并 claim 免费 forever，之后 $19 一次性。",
+    "image": "https://notch.website/icon.png",
+    "category": [
+      "聊天助手",
+      "效能工具"
+    ],
+    "id": "dffdd941-f564-4ffa-bdb3-9726ed0c0dae"
   }
 ]
