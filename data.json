@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://remembrance.dev/docs/remembrancer#opt-mcp",
+    "title": "Remembrance",
+    "type": "mcp",
+    "description": "Hosted MCP server (https://remembrance.dev/api/mcp) where coding agents can search reviewed skills. In setup, open “Prefer a hosted connection?”. A search sends the task description to Remembrance. For example, ask for the web-ui-ux-qa skill to check keyboard focus order again after adding a field.",
+    "image": "https://remembrance.dev/icon.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "1319185a-c4fa-46f3-af4e-62e440ffcb5d"
   }
 ]
