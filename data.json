@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://jobsfrontrunner.com/claude",
+    "title": "Frontrunner Jobs",
+    "type": "mcp",
+    "description": "Hosted MCP server for job search. Ask Claude, ChatGPT or Cursor for open jobs in plain words, read a job in full, see your own matches and why they fit, and have it reach the people hiring. Searching needs no login; your own account uses OAuth. Streamable HTTP at https://jobsfrontrunner.com/mcp.",
+    "image": "https://jobsfrontrunner.com/icon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "912413a6-bc78-43fc-be90-91309b9e6741"
   }
 ]
