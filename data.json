@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://krut.ai",
+    "title": "Krut AI",
+    "type": "web",
+    "description": "用自然语言描述需求，生成带 Google 登录和 PostgreSQL 数据库的全栈 Next.js 应用，并可发布到自己的域名",
+    "image": "https://krut.ai/icon.png",
+    "category": [
+      "编程工具"
+    ],
+    "id": "814d54c9-59e7-4046-988e-d7d6b0c91cc7"
   }
 ]
