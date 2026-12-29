@@ -2504,6 +2504,17 @@
     "id": "e0532822-0537-4868-a9f3-06a6041c65e9"
   },
   {
+    "url": "https://www.heycotton.app/meeting-notes",
+    "title": "Cotton for Meeting Notes",
+    "description": "Takes the meeting notes, then gives each person a page with what they promised, to tick off. No bot joins the call. Free to start.",
+    "image": "https://www.heycotton.app/cotton-mark.svg",
+    "category": [
+      "会议工具"
+    ],
+    "type": "plugin",
+    "id": "4f11b352-93a2-4531-8836-c3c9b067485e"
+  },
+  {
     "url": "https://offergoose.cn",
     "title": "多面鹅",
     "description": "免费大厂面试模拟器，线上面试答案提词器",
