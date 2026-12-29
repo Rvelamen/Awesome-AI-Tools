@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://api.allaiforms.com",
+    "title": "All AI Data API",
+    "type": "mcp",
+    "description": "Hosted remote MCP server (https://api.allaiforms.com/mcp, 30 annotated MCP tools, 1,439 tools in the full catalog) and API by All AI LLC that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 3 free trial calls a day; paid use via one-time prepaid credits from $0.99 or optional monthly screening plans.",
+    "image": "https://api.allaiforms.com/logo.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "82c1c8fd-aeee-4892-928e-57364a940608"
   }
 ]
