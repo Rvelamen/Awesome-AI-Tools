@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://upvotepulse.com/",
+    "title": "UpvotePulse",
+    "type": "mcp",
+    "description": "Read-only public Reddit data API and hosted Streamable HTTP MCP server (https://upvotepulse.com/mcp, 7 tools, Bearer API key auth) for subreddit posts, nested comments, keyword search, author snapshots, private Atom 1.0 feeds, and signed webhooks. Recurring cardless Free Developer tier (12,500 credits / 50 requests per month). Unaffiliated with Reddit, Inc.",
+    "image": "https://upvotepulse.com/apple-touch-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "db18a871-bfea-4682-8009-7717d29d745a"
   }
 ]
