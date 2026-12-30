@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
-  }
+  },
+    {
+        "url": "https://socialscrape.dev",
+        "title": "SocialScrape",
+        "type": "mcp",
+        "description": "Hosted MCP server (https://api.socialscrape.dev/mcp) and REST API for social media data: profiles, posts, comments, search, ad libraries and transcripts from 29 platforms in one JSON format. Paid, with free credits at sign-up.",
+        "image": "https://socialscrape.dev/apple-touch-icon.png",
+        "category": [
+            "MCP 服务"
+        ],
+        "id": "94595488-37e0-599f-81b1-478fdab512ff"
+    }
 ]
