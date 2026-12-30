@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://spriteai.io/agents",
+    "title": "SpriteAI MCP Server",
+    "type": "mcp",
+    "description": "游戏开发用的托管 MCP 服务。可先估算一个动作的积分开销，再从角色图生成按朝向分组的动画，导出带帧时长的精灵表供 Godot 或 Unity 导入。连接需登录，生成消耗积分。",
+    "image": "https://spriteai.io/icons/favicon.svg",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "af141273-51df-46ec-84ac-948e229c3a4c"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
