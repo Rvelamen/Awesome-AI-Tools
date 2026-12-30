@@ -20415,5 +20415,17 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://github.com/alookai/alook",
+    "title": "Alook",
+    "type": "app",
+    "description": "Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents (Claude Code, Codex, OpenCode) with $0 per-seat pricing.",
+    "image": "https://alook.ai/icon-512.png",
+    "category": [
+      "代理应用"
+    ],
+    "kind": "project",
+    "id": "1110009b-cada-4063-ad7a-2e5cc06e2a2f"
   }
 ]
