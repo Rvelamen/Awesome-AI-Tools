@@ -20369,6 +20369,17 @@
     "id": "93a2d5a6-6ea3-4d27-8806-c28318f4fc42"
   },
   {
+    "url": "https://altworthy.com/agents",
+    "title": "Altworthy MCP",
+    "type": "mcp",
+    "description": "Find alternatives to Big Tech apps and compare up to four products with dated sources for ownership, prices and licenses. Ten lookup tools need no account or API key. Submissions, corrections and status checks require OAuth.",
+    "image": "https://altworthy.com/icon-512.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "abe55961-26f2-4054-8f78-4f67224268ed"
+  },
+  {
     "url": "https://github.com/pzzaworks/trodden",
     "title": "Trodden",
     "type": "cli",
