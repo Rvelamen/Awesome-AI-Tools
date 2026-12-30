@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://vidtidy.cn",
+    "title": "净影 VidTidy",
+    "type": "web",
+    "description": "在线 AI 视频工具十四件套：清理自有素材的硬字幕/水印/Logo、换外语字幕、高清修复、文案提取、反推提示词、AI 图片/视频鉴伪痕迹参考、老照片修复与证件照换底；注册送 50 积分，另有 API 与远程 MCP。",
+    "image": "https://vidtidy.cn/favicon.ico",
+    "category": [
+      "视频工具",
+      "MCP 服务"
+    ],
+    "id": "2bea8bba-835d-4b8d-879c-f290e0f6dc82"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
