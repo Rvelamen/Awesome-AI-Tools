@@ -1,5 +1,17 @@
 [
   {
+    "url": "https://github.com/whereisdw/claude-code-breaking-changes",
+    "title": "Claude Code Breaking Changes",
+    "type": "skill",
+    "description": "Primary-source table, JSON feed, and MIT Agent Skill tracking Claude Code breaking changes, default shifts, and removals.",
+    "image": "",
+    "category": [
+      "Agent 技能"
+    ],
+    "kind": "project",
+    "id": "c7d89c99-1a2a-42a1-aa15-347b5b1d9b30"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
