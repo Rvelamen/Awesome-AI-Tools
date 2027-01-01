@@ -20415,5 +20415,17 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://www.tingtingnotes.com/",
+    "title": "听听笔记",
+    "type": "web",
+    "description": "会议录音转文字，区分发言人，按模板整理决议和待办。手机实时转写时可拍下白板，按时间对照原声回听。",
+    "image": "https://www.tingtingnotes.com/app-icon.png",
+    "category": [
+      "会议工具",
+      "音频工具"
+    ],
+    "id": "aa475966-c7bd-4bb6-975a-266092fa250d"
   }
 ]
