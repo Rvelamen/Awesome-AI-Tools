@@ -18777,6 +18777,17 @@
     "id": "54210ded-48b6-496a-a2ab-1c2672ee3f00"
   },
   {
+    "url": "https://dshapp.ai/templates?lang=zh",
+    "title": "DSH Explore",
+    "type": "web",
+    "description": "用附带测试步骤的提示词制作单键游戏、3D 陶轮和齿轮实验，比较操作结果并修改提示词。",
+    "image": "https://dshapp.ai/mark.svg",
+    "category": [
+      "提示词工程"
+    ],
+    "id": "7a13f7b2-e312-46b9-a747-d645d94c7db9"
+  },
+  {
     "url": "https://gptimages26.com/",
     "title": "Image26",
     "type": "web",
