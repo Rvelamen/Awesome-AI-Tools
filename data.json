@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://mcpdesk.ai/",
+    "title": "MCP Desk",
+    "type": "mcp",
+    "description": "Hosted MCP server (https://mcp.mcpdesk.ai/oauth/mcp, OAuth) that lets Claude, ChatGPT, Cursor or Codex run commands, edit files, manage services and use the screen on your own Windows, macOS and Linux computers. Needs the closed-source MCP Desk agent on each computer.",
+    "image": "https://raw.githubusercontent.com/mcpdesk/mcpdesk-connectors/main/claude/mcpdesk/assets/mcpdesk.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "b7a4f0c2-5d1e-4c86-9a37-2e60d8f1b953"
   }
 ]
