@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://openingsfirst.com/connect",
+    "title": "OpeningsFirst",
+    "type": "mcp",
+    "description": "Hosted MCP server for job search. Finds new jobs read from 150,000+ employers' own career pages, mostly in the US and India, and helps tailor a résumé, prepare an application for the person to check and submit, and keep track of it. Needs an account (OAuth); a free account covers one full application, then a paid membership. Works in Claude, ChatGPT, Codex and Cursor. Streamable HTTP at https://openingsfirst.com/mcp.",
+    "image": "https://openingsfirst.com/apple-touch-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "7324b7ea-7646-4b0d-90fc-d7e4f919ab75"
   }
 ]
