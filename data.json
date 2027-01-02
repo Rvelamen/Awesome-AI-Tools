@@ -20415,5 +20415,16 @@
     ],
     "kind": "project",
     "id": "3f8a1c6e-9b2d-4a7f-8e5c-1d6b0a9f4e27"
+  },
+  {
+    "url": "https://hproxy.com/proxies-for-ai-agents",
+    "title": "HProxy MCP",
+    "type": "mcp",
+    "description": "Hosted remote MCP server (https://mcp.hproxy.com/mcp) by HProxy with three tools that need no key or account: proxy_list (proxies from HProxy's public pool, checked continuously, with protocol, anonymity, country, latency and uptime), proxy_check (tests proxies live) and ip_lookup (country, city, ASN and network of an IP address). Listed in the official MCP registry as com.hproxy/mcp.",
+    "image": "https://hproxy.com/apple-icon.png",
+    "category": [
+      "MCP 服务"
+    ],
+    "id": "c12f119f-d1bb-4c9e-bce7-9ecdc634bf1d"
   }
 ]
