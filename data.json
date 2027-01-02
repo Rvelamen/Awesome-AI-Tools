@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://genplenty.com/",
+    "title": "GenPlenty",
+    "type": "web",
+    "description": "上传图片或用文字生成首帧，再描述主体动作和镜头运动来制作短视频。可在生成前查看不同分辨率对应的预估积分。",
+    "image": "https://raw.githubusercontent.com/CreativeValue/genplenty-mcp/main/assets/genplenty.svg",
+    "category": [
+      "视频工具"
+    ],
+    "id": "d2bb22ed-bee8-46fd-acf1-11705f0b979f"
+  },
+  {
     "url": "https://heavytoolz.com/tools/background-remover",
     "title": "HeavyToolz Background Remover",
     "type": "web",
